@@ -359,7 +359,29 @@ def reconcile_blocked(st):
                 save_state(st)
 
 
+def restart_if_stale_token():
+    """11/30: 장기 실행 루프는 시작할 때의 IG_TOKEN을 계속 쓴다. 토큰을 바꾼 시각(RESTART_BEFORE)보다
+    먼저 시작된 루프면 스스로 끝내서 워크플로 restart 단계가 새 토큰으로 다시 시작하게 한다."""
+    flag = Path(__file__).resolve().parent.parent / "state" / "restart_before.txt"
+    if not flag.exists():
+        return
+    try:
+        cutoff = dt.datetime.fromisoformat(flag.read_text().strip()).timestamp()
+        ppid = os.getppid()
+        btime = next(int(l.split()[1]) for l in open("/proc/stat") if l.startswith("btime"))
+        ticks = int(open(f"/proc/{ppid}/stat").read().rsplit(")", 1)[1].split()[19])
+        started = btime + ticks / os.sysconf("SC_CLK_TCK")
+        if started < cutoff:
+            print(f"토큰 교체 전 시작된 루프 → 재시작 (시작 {dt.datetime.fromtimestamp(started)})")
+            import signal
+            os.kill(ppid, signal.SIGTERM)
+            sys.exit(0)
+    except Exception as e:
+        print(f"재시작 확인 실패: {e}")
+
+
 def main():
+    restart_if_stale_token()
     now = dt.datetime.now(KST)
     only = os.environ.get("ONLY")
     st = load_state()
