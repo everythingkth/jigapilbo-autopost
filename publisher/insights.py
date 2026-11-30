@@ -80,6 +80,9 @@ def open_comments(media):
             cs = get(f"{m['id']}/comments", fields="id,text,username,timestamp,replies{id,username}", limit=50).get("data", [])
         except Exception as e:
             print("댓글 읽기 실패(권한 확인):", e)
+            # 11/30: 조용히 넘어가면 '댓글 0개'로 오해함 → 실패 사유를 파일에 남긴다
+            (STATE / "comments_open.json").write_text(json.dumps(
+                [{"error": "댓글 읽기 실패", "media_id": m["id"], "detail": str(e)[:400]}], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
             return
         for c in cs:
             if c.get("username") == me or c["id"] in done:
