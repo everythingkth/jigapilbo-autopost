@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-30T16:31+09:00",
+ "collected_at": "2026-11-30T17:57+09:00",
  "account": {
   "username": "kkaeal.toon",
   "followers_count": 11,
@@ -14,17 +14,17 @@
    "media_product_type": "REELS",
    "timestamp": "2026-11-30T06:38:18+0000",
    "permalink": "https://www.instagram.com/reel/DgWxz-zBPt1/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_head": "🔁 중소기업 다니는 동기한테 보내 주세요.",
-   "reach": 78,
+   "reach": 117,
    "saved": 0,
    "shares": 0,
-   "views": 113,
-   "total_interactions": 0,
-   "likes": 0,
+   "views": 135,
+   "total_interactions": 1,
+   "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2009
+   "ig_reels_avg_watch_time": 2822
   },
   {
    "id": "17949560652365935",
@@ -35,14 +35,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "🔁 회사 동기한테 보내서 물어보세요.",
-   "reach": 697,
+   "reach": 950,
    "saved": 1,
    "shares": 0,
-   "views": 933,
+   "views": 1243,
    "total_interactions": 3,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3094
+   "ig_reels_avg_watch_time": 3072
   },
   {
    "id": "17889694893690532",
@@ -51,16 +51,16 @@
    "timestamp": "2026-11-26T10:41:25+0000",
    "permalink": "https://www.instagram.com/reel/DgM6dMRgAPR/",
    "like_count": 4,
-   "comments_count": 1,
+   "comments_count": 2,
    "caption_head": "🔁 자취방 구하는 친구한테 보내서 물어보세요.",
    "reach": 104,
    "saved": 0,
    "shares": 0,
    "views": 126,
-   "total_interactions": 5,
+   "total_interactions": 6,
    "likes": 4,
-   "comments": 1,
-   "ig_reels_avg_watch_time": 4056
+   "comments": 2,
+   "ig_reels_avg_watch_time": 5166
   },
   {
    "id": "17993110590077641",
@@ -86,15 +86,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-11-25T10:37:32+0000",
    "permalink": "https://www.instagram.com/reel/DgKVOD9B_8y/",
-   "like_count": 2,
+   "like_count": 3,
    "comments_count": 0,
    "caption_head": "평생 딱 하나만 고른다면?",
    "reach": 112,
    "saved": 0,
    "shares": 0,
    "views": 123,
-   "total_interactions": 2,
-   "likes": 2,
+   "total_interactions": 3,
+   "likes": 3,
    "comments": 0,
    "ig_reels_avg_watch_time": 2604
   },
@@ -186,7 +186,7 @@
    "total_interactions": 5,
    "likes": 5,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3328
+   "ig_reels_avg_watch_time": 3397
   },
   {
    "id": "17996095518024772",
@@ -204,7 +204,7 @@
    "total_interactions": 4,
    "likes": 4,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2723
+   "ig_reels_avg_watch_time": 3166
   },
   {
    "id": "18134593444892056",
@@ -222,7 +222,7 @@
    "total_interactions": 7,
    "likes": 5,
    "comments": 1,
-   "ig_reels_avg_watch_time": 3094
+   "ig_reels_avg_watch_time": 3446
   },
   {
    "id": "18232649737332461",
@@ -240,7 +240,7 @@
    "total_interactions": 4,
    "likes": 4,
    "comments": 0,
-   "ig_reels_avg_watch_time": 1781
+   "ig_reels_avg_watch_time": 2178
   },
   {
    "id": "17913637908311412",
