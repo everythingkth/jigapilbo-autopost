@@ -4,7 +4,8 @@
 11/26 방향 전환(500개 계정 조사: 돈+툰/캐릭터 소형 계정 릴스 조회 중앙값 1,744 vs 정보카드 268).
 사용: python tools/reels/make_toon.py <spec.json> --date 2026-11-27 --at 2026-11-27T12:30+09:00
 스펙: {"pid","title","topbar":[줄...],"panels":[{"expr":"shock","say":"말풍선","narr":"아래 설명","dur":2.2}...],
-       "cta":"마지막 컷 아래 한 줄(선택)","caption":"...","music_seed":숫자(선택)}
+       "cta":"마지막 컷 아래 한 줄(선택)","caption":"...","music_seed":숫자(선택),
+       "status":"입사 1년차 · 통장 1,240,000원"(선택, 12/1 공부: 연재형 소형 툰 계정의 '잔고 카운터' 구조. 컷마다 바꾸려면 panels[i].status)}
  - topbar 줄은 문자열 또는 [["강조","#FFC531"]] 형식
  - expr 은 tools/char/kkaeal.py PRESETS 이름
 """
@@ -42,6 +43,8 @@ def panel_html(spec, i):
         cta = f'<div class="cta" style="display:block">{html.escape(spec["cta"]).replace(chr(10), "<br>")}</div>'
     bubble = f'<div class="say">{say}</div>' if say else ""
     char = kkaeal.expr(p["expr"], 640)
+    st = p.get("status", spec.get("status", ""))
+    status = f'<div class="status">{html.escape(st)}</div>' if st else ""
     return f"""<!doctype html><meta charset="utf-8"><style>
 @font-face{{font-family:P;font-weight:900;src:url(file://{FD}/Pretendard-Black.otf)}}
 @font-face{{font-family:P;font-weight:800;src:url(file://{FD}/Pretendard-ExtraBold.otf)}}
@@ -58,11 +61,12 @@ def panel_html(spec, i):
 .narr{{position:absolute;top:1335px;left:84px;right:84px;font-weight:800;font-size:50px;line-height:1.32;text-align:center;letter-spacing:-1px}}
 .narr b{{color:#E0611F}}
 .cta{{position:absolute;top:1335px;left:84px;right:84px;font-weight:900;font-size:56px;line-height:1.3;text-align:center;color:#E0611F;display:none}}
+.status{{position:absolute;top:586px;left:0;right:0;text-align:center;font-weight:900;font-size:34px;color:#4A2E1B;letter-spacing:-0.5px}}
 .dots{{position:absolute;top:1590px;left:0;right:0;display:flex;justify-content:center;gap:14px}}.dots i{{width:22px;height:22px;border-radius:50%;background:#E9DCC0}}.dots i.on{{background:#4A2E1B}}
 </style>
 <div class="head"><div class="name">깨알이<small>사회초년생 재테크툰</small></div><div class="tag">{html.escape(spec.get("series", "깨알 정보"))}</div></div>
 <div class="bar"><div>{top}</div></div>
-<div class="panel">{bubble}{char}</div>
+{status}<div class="panel" style="{'top:640px;height:670px' if st else ''}">{bubble}{char}</div>
 <div class="narr">{narr}</div>{cta}
 <div class="dots">{dots}</div>"""
 
