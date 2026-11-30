@@ -50,8 +50,13 @@ def collect():
         out["account"] = get(uid, fields="username,followers_count,follows_count,media_count")
     except Exception as e:
         out["account_error"] = str(e)
-    media = get(f"{uid}/media", fields="id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count", limit=50).get("data", [])
-    for m in media:
+    # 11/30: 50개만 보면 예전 글 댓글을 놓침 → 다음 페이지까지 전부(최대 300개)
+    page = get(f"{uid}/media", fields="id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count", limit=50)
+    media = page.get("data", [])
+    while page.get("paging", {}).get("next") and len(media) < 300:
+        page = requests.get(page["paging"]["next"], timeout=30).json()
+        media += page.get("data", [])
+    for m in media[:50]:
         is_reel = m.get("media_product_type") == "REELS"
         row = {k: m.get(k) for k in ("id", "media_type", "media_product_type", "timestamp", "permalink", "like_count", "comments_count")}
         row["caption_head"] = (m.get("caption") or "").split("\n")[0][:80]
@@ -73,6 +78,7 @@ def open_comments(media):
         pass
     done = load(STATE / "replies_done.json", {})
     rows = []
+    seen = []
     for m in media:
         if not m.get("comments_count"):
             continue
@@ -85,14 +91,18 @@ def open_comments(media):
                 [{"error": "댓글 읽기 실패", "media_id": m["id"], "detail": str(e)[:400]}], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
             return
         for c in cs:
+            replied = any(r.get("username") == me for r in (c.get("replies") or {}).get("data", []))
+            seen.append({"media": m.get("permalink"), "comment_id": c["id"], "username": c.get("username"),
+                         "text": (c.get("text") or "")[:200], "mine": c.get("username") == me,
+                         "replied": replied or c["id"] in done, "timestamp": c.get("timestamp")})
             if c.get("username") == me or c["id"] in done:
                 continue
-            replied = any(r.get("username") == me for r in (c.get("replies") or {}).get("data", []))
             if not replied:
                 rows.append({"comment_id": c["id"], "media_id": m["id"], "permalink": m.get("permalink"),
                              "post": (m.get("caption") or "").split("\n")[0][:80],
                              "username": c.get("username"), "text": c.get("text"), "timestamp": c.get("timestamp")})
     (STATE / "comments_open.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (STATE / "insights" / "comments_seen.json").write_text(json.dumps({"me": me, "comments": seen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"답글 대기 댓글 {len(rows)}개")
 
 
