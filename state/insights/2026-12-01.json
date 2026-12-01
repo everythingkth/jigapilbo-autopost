@@ -1,8 +1,8 @@
 {
- "collected_at": "2026-12-01T09:09+09:00",
+ "collected_at": "2026-12-01T12:07+09:00",
  "account": {
   "username": "kkaeal.toon",
-  "followers_count": 11,
+  "followers_count": 12,
   "follows_count": 82,
   "media_count": 73,
   "id": "30030839523173068"
@@ -35,14 +35,14 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "🔁 연말정산 처음 하는 동기한테 보내 주세요.",
-   "reach": 113,
+   "reach": 114,
    "saved": 0,
    "shares": 0,
-   "views": 124,
+   "views": 125,
    "total_interactions": 1,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2145
+   "ig_reels_avg_watch_time": 2131
   },
   {
    "id": "18019288808967904",
@@ -71,14 +71,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "🔁 회사 동기한테 보내서 물어보세요.",
-   "reach": 1049,
+   "reach": 1053,
    "saved": 1,
    "shares": 0,
-   "views": 1320,
+   "views": 1329,
    "total_interactions": 3,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3056
+   "ig_reels_avg_watch_time": 3068
   },
   {
    "id": "17889694893690532",
