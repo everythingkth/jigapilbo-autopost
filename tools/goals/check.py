@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 KST = timezone(timedelta(hours=9))
 root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 day = sys.argv[1] if len(sys.argv) > 1 else (datetime.now(KST) - timedelta(days=1)).strftime("%Y-%m-%d")
-f = sorted(glob.glob(os.path.join(root, "state", "insights", "*.json")))[-1]
+f = sorted(glob.glob(os.path.join(root, "state", "insights", "20*.json")))[-1]
 ins = json.load(open(f, encoding="utf-8"))
 coll = datetime.fromisoformat(ins["collected_at"])
 reels, best = [], {"reach": 0, "watch": 0}
