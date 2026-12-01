@@ -36,7 +36,7 @@ if g and reels:
            "avg_watch_sec": max((r["avg_watch_sec"] for r in reels if isinstance(r["avg_watch_sec"], float)), default=None),
            "interactions": sum(r["interactions"] for r in reels)}
     out["actual"] = act
-    out["achieved"] = {k: (act[k] is not None and act[k] >= v) for k, v in g.items()}
+    out["achieved"] = {k: (act[k] is not None and act[k] >= v) for k, v in g.items() if k in act}
     out["goals"] = g
 elif g:
     out["note"] = "목표는 있으나 그날 게시된 릴스가 인사이트에 없음(게시 실패 또는 미수집)"
