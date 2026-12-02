@@ -31,7 +31,43 @@ def rich(line):
     return out
 
 
+def grid_html(spec):
+    """12/2 공부 E2: 선택지 4~6개를 한 화면에 모은 정지 그리드(게임형). spec: layout=grid, topbar, status,
+    options=[{"title":"..","sub":"..","expr":".."}...], question="..", panels=[{"dur":15}]"""
+    top = "<br>".join(rich(x) for x in spec["topbar"])
+    st = spec.get("status", "")
+    cards = ""
+    for k, o in enumerate(spec["options"]):
+        cards += (f'<div class="card"><div class="no">{k + 1}</div><div class="ct">{html.escape(o["title"]).replace(chr(10), "<br>")}</div>'
+                  f'<div class="cs">{html.escape(o.get("sub", "")).replace(chr(10), "<br>")}</div>{kkaeal.expr(o.get("expr", "basic"), 170)}</div>')
+    q = html.escape(spec.get("question", "")).replace(chr(10), "<br>")
+    return f"""<!doctype html><meta charset="utf-8"><style>
+@font-face{{font-family:P;font-weight:900;src:url(file://{FD}/Pretendard-Black.otf)}}
+@font-face{{font-family:P;font-weight:800;src:url(file://{FD}/Pretendard-ExtraBold.otf)}}
+*{{box-sizing:border-box}}body{{margin:0;width:{W}px;height:{H}px;background:#FFF8E6;font-family:P,sans-serif;position:relative;overflow:hidden;color:#4A2E1B}}
+.head{{position:absolute;top:150px;left:84px;right:84px;display:flex;justify-content:space-between;align-items:center}}
+.name{{font-weight:900;font-size:54px;letter-spacing:-1px}}.name small{{font-size:34px;font-weight:800;color:#B08A5A;margin-left:10px}}
+.tag{{background:#F5B82E;font-weight:900;font-size:36px;padding:10px 26px;border-radius:40px;border:5px solid #4A2E1B}}
+.bar{{position:absolute;top:240px;left:0;right:0;height:230px;background:#24346B;color:#fff;font-weight:900;font-size:66px;line-height:1.22;letter-spacing:-2px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 40px}}
+.status{{position:absolute;top:482px;left:0;right:0;text-align:center;font-weight:900;font-size:34px}}
+.grid{{position:absolute;top:540px;left:60px;right:60px;display:grid;grid-template-columns:1fr 1fr;gap:26px}}
+.card{{position:relative;height:300px;background:#fff;border:6px solid #4A2E1B;border-radius:34px;padding:22px 22px 0 92px;overflow:hidden}}
+.no{{position:absolute;top:20px;left:20px;width:58px;height:58px;border-radius:50%;background:#E0611F;color:#fff;font-weight:900;font-size:36px;display:flex;align-items:center;justify-content:center}}
+.ct{{font-weight:900;font-size:44px;line-height:1.18;letter-spacing:-1.5px}}
+.cs{{margin-top:8px;font-weight:800;font-size:30px;line-height:1.25;color:#8A6A45;letter-spacing:-0.5px;padding-right:110px}}
+.card svg{{position:absolute;right:-14px;bottom:-34px}}
+.q{{position:absolute;top:1540px;left:60px;right:60px;text-align:center;font-weight:900;font-size:52px;line-height:1.28;color:#E0611F;letter-spacing:-1px}}
+</style>
+<div class="head"><div class="name">깨알이<small>사회초년생 재테크툰</small></div><div class="tag">{html.escape(spec.get("series", "밸런스 게임"))}</div></div>
+<div class="bar"><div>{top}</div></div>
+<div class="status">{html.escape(st)}</div>
+<div class="grid">{cards}</div>
+<div class="q">{q}</div>"""
+
+
 def panel_html(spec, i):
+    if spec.get("layout") == "grid":
+        return grid_html(spec)
     p = spec["panels"][i]
     n = len(spec["panels"])
     top = "<br>".join(rich(x) for x in spec["topbar"])
