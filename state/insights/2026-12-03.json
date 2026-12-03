@@ -1,30 +1,48 @@
 {
- "collected_at": "2026-12-03T09:09+09:00",
+ "collected_at": "2026-12-03T17:13+09:00",
  "account": {
   "username": "kkaeal.toon",
   "followers_count": 15,
   "follows_count": 88,
-  "media_count": 77,
+  "media_count": 78,
   "id": "30030839523173068"
  },
  "media": [
+  {
+   "id": "18402007939160751",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-03T03:49:42+0000",
+   "permalink": "https://www.instagram.com/reel/DgeM51Ihkvm/",
+   "like_count": 1,
+   "comments_count": 0,
+   "caption_head": "12월, 깨알이 통장으로 연말정산 전에 뭘 더 할 수 있을까 🤔",
+   "reach": 53,
+   "saved": 0,
+   "shares": 0,
+   "views": 65,
+   "total_interactions": 1,
+   "likes": 1,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 2274
+  },
   {
    "id": "18130192456899376",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-02T10:47:04+0000",
    "permalink": "https://www.instagram.com/reel/DgcX4HDIGrB/",
-   "like_count": 1,
+   "like_count": 2,
    "comments_count": 0,
    "caption_head": "내년 연봉 협상, 하나만 고를 수 있다면?",
-   "reach": 104,
+   "reach": 111,
    "saved": 0,
    "shares": 0,
-   "views": 124,
-   "total_interactions": 1,
-   "likes": 1,
+   "views": 136,
+   "total_interactions": 2,
+   "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2701
+   "ig_reels_avg_watch_time": 2824
   },
   {
    "id": "18321052204303110",
@@ -42,7 +60,7 @@
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 1982
+   "ig_reels_avg_watch_time": 1969
   },
   {
    "id": "18112108769275293",
@@ -861,23 +879,6 @@
    "saved": 0,
    "shares": 0,
    "views": 0,
-   "total_interactions": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "17908668615665439",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-10-25T03:36:49+0000",
-   "permalink": "https://www.instagram.com/p/De5wdgeFhov/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_head": "올해 연말정산, 연금저축·IRP로 얼마나 돌려받을 수 있을까요?",
-   "reach": 0,
-   "saved": 0,
-   "shares": 0,
-   "views": 1,
    "total_interactions": 0,
    "likes": 0,
    "comments": 0
