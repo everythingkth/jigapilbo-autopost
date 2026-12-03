@@ -331,6 +331,58 @@
    "interactions": 6,
    "rule": "팔로워 = 14 + (주간 25-14)÷5일 올림 3 → 17. 도달 = 최고 1,049×1.3. 시청 = 주간 목표 4초. 반응 6"
   },
-  "note": "12/3부터 19:30 게임은 한 화면 그리드(E2-B, G009 15초). 12:30 R007 고향사랑기부(E1-B)."
+  "note": "12/3부터 19:30 게임은 한 화면 그리드(E2-B, G009 15초). 12:30 R007 고향사랑기부(E1-B).",
+  "actual": {
+   "followers_total": 15,
+   "best_reel_reach": 108,
+   "avg_watch_sec": 2.7,
+   "interactions": 3,
+   "collected_at": "2026-12-03T09:09+09:00",
+   "per_reel": {
+    "R006 12:45 (6.7초, E1-A)": {
+     "reach": 108,
+     "views": 122,
+     "watch": 1.98,
+     "watch_ratio": 0.3,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 2,
+     "hours": 20.4
+    },
+    "G008 19:47 (5.9초, E2-A)": {
+     "reach": 104,
+     "views": 124,
+     "watch": 2.7,
+     "watch_ratio": 0.46,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 1,
+     "hours": 13.4
+    }
+   },
+   "mixed": "12/2 07:35~08:05 팔로우·댓글(12/1 후보)은 12/2 09:09 수집 전이라 대부분 12/1 쪽에 섞임. 12/2 저녁 팔로우·댓글 없음. +1은 아침 활동의 늦은 맞팔일 수 있음"
+  },
+  "achieved": {
+   "followers_total": false,
+   "best_reel_reach": false,
+   "avg_watch_sec": false,
+   "interactions": false
+  }
+ },
+ "2026-12-03": {
+  "reels": [
+   "R007 12:30 깨알이툰 #5 고향사랑기부(E1-B 6컷 12.4초, 1컷 숫자 질문으로 다시 만듦)",
+   "G009 19:30 평생 다닐 회사 장점 하나(E2-B 그리드 첫 편 15초)"
+  ],
+  "goals": {
+   "followers_total": 18,
+   "best_reel_reach": 1364,
+   "avg_watch_sec": 4.0,
+   "interactions": 6,
+   "rule": "팔로워 = 15 + (주간 25-15)÷4일 올림 3 → 18. 도달 = 최고 1,049×1.3. 시청 = 주간 목표 4초. 반응 6(어제 3의 두 배)"
+  },
+  "note": "12/3 09:07 점검. 바꾼 것: 툰 1컷 대사를 숫자 질문으로(R007부터). 12/4 R008 안경 의료비(E1-A)·G010 보너스 100만원 그리드(E2-B) 만듦."
  }
 }
