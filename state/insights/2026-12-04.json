@@ -1,30 +1,48 @@
 {
- "collected_at": "2026-12-04T09:08+09:00",
+ "collected_at": "2026-12-04T17:08+09:00",
  "account": {
   "username": "kkaeal.toon",
-  "followers_count": 16,
+  "followers_count": 18,
   "follows_count": 98,
-  "media_count": 79,
+  "media_count": 80,
   "id": "30030839523173068"
  },
  "media": [
+  {
+   "id": "18234182788330944",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-04T03:34:01+0000",
+   "permalink": "https://www.instagram.com/reel/Dggv6ptOVdw/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "깨알이 새 안경 30만원… 이것도 연말정산에 들어갈까? 👓",
+   "reach": 103,
+   "saved": 1,
+   "shares": 0,
+   "views": 116,
+   "total_interactions": 1,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 1688
+  },
   {
    "id": "18646258774029651",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-03T10:31:42+0000",
    "permalink": "https://www.instagram.com/reel/Dge66bABZpf/",
-   "like_count": 4,
+   "like_count": 6,
    "comments_count": 0,
    "caption_head": "입사 2년차 깨알이가 평생 다닐 회사를 고른다면? 장점은 딱 하나만 가질 수 있어요.",
-   "reach": 2033,
-   "saved": 0,
-   "shares": 0,
-   "views": 2777,
-   "total_interactions": 4,
-   "likes": 4,
+   "reach": 6049,
+   "saved": 1,
+   "shares": 4,
+   "views": 8610,
+   "total_interactions": 11,
+   "likes": 6,
    "comments": 0,
-   "ig_reels_avg_watch_time": 8721
+   "ig_reels_avg_watch_time": 10544
   },
   {
    "id": "18402007939160751",
@@ -53,14 +71,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "내년 연봉 협상, 하나만 고를 수 있다면?",
-   "reach": 114,
+   "reach": 115,
    "saved": 0,
    "shares": 0,
-   "views": 137,
+   "views": 139,
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2807
+   "ig_reels_avg_watch_time": 2875
   },
   {
    "id": "18321052204303110",
@@ -89,14 +107,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "12월 월급날, 깨알이 통장에 남은 돈 30만원.",
-   "reach": 247,
+   "reach": 248,
    "saved": 2,
    "shares": 0,
-   "views": 307,
+   "views": 308,
    "total_interactions": 4,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2985
+   "ig_reels_avg_watch_time": 2975
   },
   {
    "id": "18138135244785164",
@@ -179,14 +197,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "🔁 회사 동기한테 보내서 물어보세요.",
-   "reach": 1059,
+   "reach": 1061,
    "saved": 1,
    "shares": 0,
-   "views": 1332,
+   "views": 1333,
    "total_interactions": 3,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3060
+   "ig_reels_avg_watch_time": 3058
   },
   {
    "id": "17889694893690532",
@@ -197,14 +215,14 @@
    "like_count": 4,
    "comments_count": 2,
    "caption_head": "🔁 자취방 구하는 친구한테 보내서 물어보세요.",
-   "reach": 104,
+   "reach": 105,
    "saved": 0,
    "shares": 0,
-   "views": 126,
+   "views": 127,
    "total_interactions": 6,
    "likes": 4,
    "comments": 2,
-   "ig_reels_avg_watch_time": 5294
+   "ig_reels_avg_watch_time": 5324
   },
   {
    "id": "17993110590077641",
@@ -233,14 +251,14 @@
    "like_count": 3,
    "comments_count": 0,
    "caption_head": "평생 딱 하나만 고른다면?",
-   "reach": 112,
+   "reach": 113,
    "saved": 0,
    "shares": 0,
-   "views": 123,
+   "views": 124,
    "total_interactions": 3,
    "likes": 3,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2611
+   "ig_reels_avg_watch_time": 2636
   },
   {
    "id": "17923856526239934",
@@ -341,14 +359,14 @@
    "like_count": 4,
    "comments_count": 0,
    "caption_head": "월급날 30만원이 남았다면, A vs B 딱 하나만 고른다면?",
-   "reach": 109,
+   "reach": 110,
    "saved": 0,
    "shares": 0,
-   "views": 127,
+   "views": 128,
    "total_interactions": 4,
    "likes": 4,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3166
+   "ig_reels_avg_watch_time": 3150
   },
   {
    "id": "18134593444892056",
@@ -377,14 +395,14 @@
    "like_count": 4,
    "comments_count": 0,
    "caption_head": "보너스 100만원이 들어왔다면, 딱 하나만 고른다면?",
-   "reach": 108,
+   "reach": 109,
    "saved": 0,
    "shares": 0,
-   "views": 121,
+   "views": 123,
    "total_interactions": 4,
    "likes": 4,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2178
+   "ig_reels_avg_watch_time": 2248
   },
   {
    "id": "17913637908311412",
@@ -859,23 +877,6 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "미국 금리 결과, 한국 시간으로 언제 나올까요?",
-   "reach": 0,
-   "saved": 0,
-   "shares": 0,
-   "views": 0,
-   "total_interactions": 1,
-   "likes": 1,
-   "comments": 0
-  },
-  {
-   "id": "18194439775364150",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-10-25T09:39:48+0000",
-   "permalink": "https://www.instagram.com/p/De6aAp3Fj9d/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_head": "아이폰 듀오, 지원금 받을까요 25% 할인 받을까요?",
    "reach": 0,
    "saved": 0,
    "shares": 0,
