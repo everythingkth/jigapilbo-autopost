@@ -1,13 +1,31 @@
 {
- "collected_at": "2026-12-05T09:09+09:00",
+ "collected_at": "2026-12-05T17:24+09:00",
  "account": {
   "username": "kkaeal.toon",
   "followers_count": 20,
   "follows_count": 98,
-  "media_count": 81,
+  "media_count": 82,
   "id": "30030839523173068"
  },
  "media": [
+  {
+   "id": "18155453971514798",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-05T03:37:29+0000",
+   "permalink": "https://www.instagram.com/reel/DgjVF5hq-6p/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "매달 나가는 학자금 상환액… 깨알이 통장에서 빠져나간 이 돈, 연말정산에서 돌려받을 수 있을까? 🎓",
+   "reach": 111,
+   "saved": 0,
+   "shares": 0,
+   "views": 124,
+   "total_interactions": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 2170
+  },
   {
    "id": "18023510669738758",
    "media_type": "VIDEO",
@@ -17,14 +35,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "입사 2년차 깨알이 통장에 연말 보너스 100만원이 들어온다면? 딱 한 곳에만 쓸 수 있어요.",
-   "reach": 139,
+   "reach": 143,
    "saved": 0,
    "shares": 0,
-   "views": 149,
+   "views": 156,
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3221
+   "ig_reels_avg_watch_time": 3256
   },
   {
    "id": "18234182788330944",
@@ -51,16 +69,16 @@
    "timestamp": "2026-12-03T10:31:42+0000",
    "permalink": "https://www.instagram.com/reel/Dge66bABZpf/",
    "like_count": 6,
-   "comments_count": 1,
+   "comments_count": 2,
    "caption_head": "입사 2년차 깨알이가 평생 다닐 회사를 고른다면? 장점은 딱 하나만 가질 수 있어요.",
-   "reach": 9115,
+   "reach": 9127,
    "saved": 1,
    "shares": 7,
-   "views": 13006,
-   "total_interactions": 15,
+   "views": 13065,
+   "total_interactions": 16,
    "likes": 6,
-   "comments": 1,
-   "ig_reels_avg_watch_time": 11080
+   "comments": 2,
+   "ig_reels_avg_watch_time": 11093
   },
   {
    "id": "18402007939160751",
@@ -865,23 +883,6 @@
    "saved": 0,
    "shares": 0,
    "views": 2,
-   "total_interactions": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "17977500138150549",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-10-26T09:44:18+0000",
-   "permalink": "https://www.instagram.com/p/De8_T93HNbz/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_head": "[추진 단계·법 개정 필요] 국민연금 '적용제외' 667만명, 나도 해당될까요?",
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "views": 1,
    "total_interactions": 0,
    "likes": 0,
    "comments": 0
