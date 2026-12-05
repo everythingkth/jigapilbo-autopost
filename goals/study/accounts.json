@@ -273,10 +273,6 @@
     47000
    ],
    [
-    "alpaca_is_free",
-    44000
-   ],
-   [
     "instatoon_stock",
     40000
    ],
@@ -287,6 +283,10 @@
    [
     "jjumi_s2",
     20000
+   ],
+   [
+    "taengstar_",
+    27000
    ]
   ],
   "mid_extra_seen": [
@@ -379,7 +379,8 @@
    "ppukku._.money": "9/6 이후 없음",
    "kkul_bugi": "4/28 이후 없음",
    "daengggul_money": "4/29 이후 없음",
-   "nap_zzak_": "10/21 이후 광고만"
+   "nap_zzak_": "10/21 이후 광고만",
+   "alpaca_is_free": "2022 이후 릴스 없음(12/6 교체)"
   },
   "note": "12/4 로그인 상태 갱신: 비슷 30/30(멈춘 3곳→gonggamintoon·ssuggi._·nozip_toon, +yeowoong_toon), 중간 10/10(+참고 12), 초거대 6/10 — 10만+ 돈·재테크툰 4곳 더 못 찾음(검색·추천에서 10만+ 재테크툰 계정이 광고 위주거나 일상툰). 합계 46/50."
  }
