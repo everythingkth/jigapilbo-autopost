@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-08T09:17+09:00",
+ "collected_at": "2026-12-08T11:33+09:00",
  "account": {
   "username": "kkaeal.toon",
   "followers_count": 29,
-  "follows_count": 146,
+  "follows_count": 147,
   "media_count": 88,
   "id": "30030839523173068"
  },
@@ -17,14 +17,14 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "연말정산 공제, 한 장으로 정리했어요 📌 (기준일 2026년 12월 8일)",
-   "reach": 1,
+   "reach": 108,
    "saved": 0,
    "shares": 0,
-   "views": 95,
+   "views": 140,
    "total_interactions": 1,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 1677
+   "ig_reels_avg_watch_time": 4019
   },
   {
    "id": "18037637618681989",
@@ -35,14 +35,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "입사 2년차 깨알이에게 회사 복지 쇼핑 기회가 왔어요. 예산은 딱 10만원! 어떤 조합을 고를까요?",
-   "reach": 1189,
+   "reach": 1196,
    "saved": 0,
    "shares": 0,
-   "views": 1613,
+   "views": 1617,
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 7435
+   "ig_reels_avg_watch_time": 7455
   },
   {
    "id": "18121480528812226",
@@ -53,14 +53,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "12월이 끝나기 전에, 입사 2년차 깨알이가 챙기는 연말정산 4가지 🗓️",
-   "reach": 672,
+   "reach": 674,
    "saved": 4,
    "shares": 0,
-   "views": 757,
+   "views": 762,
    "total_interactions": 7,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2923
+   "ig_reels_avg_watch_time": 2925
   },
   {
    "id": "17961027363294316",
@@ -78,7 +78,7 @@
    "total_interactions": 5,
    "likes": 4,
    "comments": 0,
-   "ig_reels_avg_watch_time": 6750
+   "ig_reels_avg_watch_time": 6747
   },
   {
    "id": "18168302779494225",
@@ -96,7 +96,7 @@
    "total_interactions": 7,
    "likes": 3,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3549
+   "ig_reels_avg_watch_time": 3548
   },
   {
    "id": "17895134967458723",
@@ -114,7 +114,7 @@
    "total_interactions": 12,
    "likes": 6,
    "comments": 4,
-   "ig_reels_avg_watch_time": 4667
+   "ig_reels_avg_watch_time": 4665
   },
   {
    "id": "18155453971514798",
