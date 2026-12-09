@@ -1,13 +1,31 @@
 {
- "collected_at": "2026-12-09T04:01+09:00",
+ "collected_at": "2026-12-09T09:08+09:00",
  "account": {
   "username": "kkaeal.toon",
-  "followers_count": 30,
+  "followers_count": 31,
   "follows_count": 147,
-  "media_count": 90,
+  "media_count": 91,
   "id": "30030839523173068"
  },
  "media": [
+  {
+   "id": "18069676901544143",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-08T23:32:30+0000",
+   "permalink": "https://www.instagram.com/reel/DgtMPbjh-YQ/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "입사 2년차 깨알이, 이번 달 회식 2차 N빵만 세 번째… 🎤",
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "views": 103,
+   "total_interactions": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 873
+  },
   {
    "id": "18590613121075546",
    "media_type": "VIDEO",
@@ -35,14 +53,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "입사 2년차 깨알이 동기들이 올해 연말정산에서 가장 많이 놓치는 4가지 🗓️",
-   "reach": 192,
+   "reach": 247,
    "saved": 0,
    "shares": 0,
-   "views": 224,
+   "views": 289,
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3617
+   "ig_reels_avg_watch_time": 3803
   },
   {
    "id": "18118592206858549",
@@ -89,14 +107,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "12월이 끝나기 전에, 입사 2년차 깨알이가 챙기는 연말정산 4가지 🗓️",
-   "reach": 676,
+   "reach": 678,
    "saved": 4,
    "shares": 0,
-   "views": 766,
+   "views": 769,
    "total_interactions": 7,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2925
+   "ig_reels_avg_watch_time": 2931
   },
   {
    "id": "17961027363294316",
@@ -107,14 +125,14 @@
    "like_count": 4,
    "comments_count": 0,
    "caption_head": "입사 2년차 깨알이에게 회사가 딱 하나만 바꿔 준대요. 뭘 고를까?",
-   "reach": 1280,
+   "reach": 1281,
    "saved": 1,
    "shares": 0,
-   "views": 1576,
+   "views": 1577,
    "total_interactions": 5,
    "likes": 4,
    "comments": 0,
-   "ig_reels_avg_watch_time": 6755
+   "ig_reels_avg_watch_time": 6750
   },
   {
    "id": "18168302779494225",
@@ -874,23 +892,6 @@
    "saved": 0,
    "shares": 0,
    "views": 0,
-   "total_interactions": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "18127116832938884",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-10-31T09:31:26+0000",
-   "permalink": "https://www.instagram.com/p/DfJ10FfFhmi/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_head": "내가 투자한 회사, 보안에 얼마 쓰는지 볼 수 있어요.",
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "views": 1,
    "total_interactions": 0,
    "likes": 0,
    "comments": 0
