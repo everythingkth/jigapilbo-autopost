@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-09",
+ "slot": "19:45 (목표 팔로우 20·댓글 20)",
+ "method": "#직장인툰·#재테크툰 검색 게시물 84개를 3초 간격으로 페이지 메타(작성자·게시일·캡션)만 확인(429 없음). 12/7까지 연락한 계정·2주 넘은 게시 제외. 12/7 이전 아웃리치 기록 파일은 작업 환경이 바뀌며 사라져 대화 기록의 계정 목록으로 대신 제외. 팔로우 중인지는 실행 직전 화면에서 확인.",
+ "shortfall": {
+  "follows": "13/20",
+  "comments": "7/20",
+  "reason": "요청 제한을 피하려 게시물 84개만 확인. 그중 조건 맞는 새 계정 18곳, 댓글→DM·카톡 유도 3곳(four_seul·ggulbees·fourtune_kimkim)·매매 일지(tiz.river)·팔로우 요청만(don.jisik) 제외. 캡션이 한 줄이라 내용 댓글을 못 쓰는 6곳은 팔로우만."
+ },
+ "follows": [
+  "cider.toon_mag",
+  "yoon.german",
+  "doduni_",
+  "moa._youn",
+  "ggang_bubu",
+  "si.taeng_",
+  "naon_zip",
+  "puru_beko_",
+  "surisuri_ari",
+  "_mal.rang_",
+  "stressful_goguma",
+  "moamoazzi",
+  "antshilok"
+ ],
+ "comments": [
+  [
+   "cider.toon_mag",
+   "DgZYnb_E0_h",
+   "월급은 못 올려 준다더니 벤츠라니 ㅋㅋ 직원들 표정이 눈에 선해요. 4화 기다릴게요"
+  ],
+  [
+   "yoon.german",
+   "DgkJWn4E4NH",
+   "폐급씨 행보가 매번 상상 이상이네요 ㅋㅋ 힐링툰으로 마무리 못 하셔도 다음 에피소드 기대할게요"
+  ],
+  [
+   "doduni_",
+   "DgW0e14BN1t",
+   "얼마로 시작하느냐보다 돈을 대하는 태도가 중요하다는 말 오래 남을 것 같아요. 비교 안 하고 우리 속도대로, 저도 새겨둘게요 🤍"
+  ],
+  [
+   "moa._youn",
+   "DgPWdebSVfS",
+   "주말에 날 잡고 하나씩 체크하라는 말 딱 필요했어요. 미리보기부터 열어볼게요!"
+  ],
+  [
+   "ggang_bubu",
+   "Dgm9P06E00N",
+   "남들 평균 말고 작년의 우리랑 비교하자는 말 너무 좋네요. 숫자에 기준 시점까지 적어 주셔서 믿음 가요"
+  ],
+  [
+   "si.taeng_",
+   "DgfGwICvKTn",
+   "월급 260만원으로 1억이라니 대단해요. 월말마다 가계부 결산하는 루틴, 저도 따라 해보고 싶어요"
+  ],
+  [
+   "naon_zip",
+   "DgjFJ8xPNNU",
+   "회사에서 자아를 찾지 않겠다는 말 너무 공감돼요 ㅋㅋ 퇴근 후의 나를 지키는 게 최고죠"
+  ]
+ ],
+ "hashes": {
+  "cider.toon_mag": "39ee94792ab21279",
+  "yoon.german": "1313d6c325fa649e",
+  "doduni_": "036fc5afa552e6a7",
+  "moa._youn": "a4e8737222f9c040",
+  "ggang_bubu": "0e98fc7e8c45f9ff",
+  "si.taeng_": "d6e5678a69af6dee",
+  "naon_zip": "500908f87f134e9c"
+ },
+ "json": {
+  "cider.toon_mag": "\"\\uc6d4\\uae09\\uc740 \\ubabb \\uc62c\\ub824 \\uc900\\ub2e4\\ub354\\ub2c8 \\ubca4\\uce20\\ub77c\\ub2c8 \\u314b\\u314b \\uc9c1\\uc6d0\\ub4e4 \\ud45c\\uc815\\uc774 \\ub208\\uc5d0 \\uc120\\ud574\\uc694. 4\\ud654 \\uae30\\ub2e4\\ub9b4\\uac8c\\uc694\"",
+  "yoon.german": "\"\\ud3d0\\uae09\\uc528 \\ud589\\ubcf4\\uac00 \\ub9e4\\ubc88 \\uc0c1\\uc0c1 \\uc774\\uc0c1\\uc774\\ub124\\uc694 \\u314b\\u314b \\ud790\\ub9c1\\ud230\\uc73c\\ub85c \\ub9c8\\ubb34\\ub9ac \\ubabb \\ud558\\uc154\\ub3c4 \\ub2e4\\uc74c \\uc5d0\\ud53c\\uc18c\\ub4dc \\uae30\\ub300\\ud560\\uac8c\\uc694\"",
+  "doduni_": "\"\\uc5bc\\ub9c8\\ub85c \\uc2dc\\uc791\\ud558\\ub290\\ub0d0\\ubcf4\\ub2e4 \\ub3c8\\uc744 \\ub300\\ud558\\ub294 \\ud0dc\\ub3c4\\uac00 \\uc911\\uc694\\ud558\\ub2e4\\ub294 \\ub9d0 \\uc624\\ub798 \\ub0a8\\uc744 \\uac83 \\uac19\\uc544\\uc694. \\ube44\\uad50 \\uc548 \\ud558\\uace0 \\uc6b0\\ub9ac \\uc18d\\ub3c4\\ub300\\ub85c, \\uc800\\ub3c4 \\uc0c8\\uaca8\\ub458\\uac8c\\uc694 \\ud83e\\udd0d\"",
+  "moa._youn": "\"\\uc8fc\\ub9d0\\uc5d0 \\ub0a0 \\uc7a1\\uace0 \\ud558\\ub098\\uc529 \\uccb4\\ud06c\\ud558\\ub77c\\ub294 \\ub9d0 \\ub531 \\ud544\\uc694\\ud588\\uc5b4\\uc694. \\ubbf8\\ub9ac\\ubcf4\\uae30\\ubd80\\ud130 \\uc5f4\\uc5b4\\ubcfc\\uac8c\\uc694!\"",
+  "ggang_bubu": "\"\\ub0a8\\ub4e4 \\ud3c9\\uade0 \\ub9d0\\uace0 \\uc791\\ub144\\uc758 \\uc6b0\\ub9ac\\ub791 \\ube44\\uad50\\ud558\\uc790\\ub294 \\ub9d0 \\ub108\\ubb34 \\uc88b\\ub124\\uc694. \\uc22b\\uc790\\uc5d0 \\uae30\\uc900 \\uc2dc\\uc810\\uae4c\\uc9c0 \\uc801\\uc5b4 \\uc8fc\\uc154\\uc11c \\ubbff\\uc74c \\uac00\\uc694\"",
+  "si.taeng_": "\"\\uc6d4\\uae09 260\\ub9cc\\uc6d0\\uc73c\\ub85c 1\\uc5b5\\uc774\\ub77c\\ub2c8 \\ub300\\ub2e8\\ud574\\uc694. \\uc6d4\\ub9d0\\ub9c8\\ub2e4 \\uac00\\uacc4\\ubd80 \\uacb0\\uc0b0\\ud558\\ub294 \\ub8e8\\ud2f4, \\uc800\\ub3c4 \\ub530\\ub77c \\ud574\\ubcf4\\uace0 \\uc2f6\\uc5b4\\uc694\"",
+  "naon_zip": "\"\\ud68c\\uc0ac\\uc5d0\\uc11c \\uc790\\uc544\\ub97c \\ucc3e\\uc9c0 \\uc54a\\uaca0\\ub2e4\\ub294 \\ub9d0 \\ub108\\ubb34 \\uacf5\\uac10\\ub3fc\\uc694 \\u314b\\u314b \\ud1f4\\uadfc \\ud6c4\\uc758 \\ub098\\ub97c \\uc9c0\\ud0a4\\ub294 \\uac8c \\ucd5c\\uace0\\uc8e0\""
+ }
+}
