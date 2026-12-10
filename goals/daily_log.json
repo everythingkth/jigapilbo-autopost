@@ -689,6 +689,63 @@
    "interactions": 6,
    "rule": "팔로워 = 31 + (주간 50-31)÷남은 5일 올림 4 → 35. 도달 = 최고 9,171×1.3. 시청 4초. 반응 = 어제 5보다 높게 6"
   },
-  "note": "12/9 09:10. 12/8 공부 루틴·저녁 아웃리치는 크롬 문제(taehun0208 로그인, 12/9 아침 응답 없음)로 못 함. 내일 S002·R014(E6 1편)·G016 준비."
+  "note": "12/9 09:10. 12/8 공부 루틴·저녁 아웃리치는 크롬 문제(taehun0208 로그인, 12/9 아침 응답 없음)로 못 함. 내일 S002·R014(E6 1편)·G016 준비.",
+  "actual": {
+   "followers_total": 31,
+   "best_reel_reach": 342,
+   "avg_watch_sec": 5.06,
+   "interactions": 3,
+   "collected_at": "2026-12-10T09:10+09:00",
+   "per_reel": {
+    "C001 08:32 (E5 회사 사연 1편 12초)": {
+     "reach": 177,
+     "views": 201,
+     "watch": 3.3,
+     "watch_ratio": 0.28,
+     "interactions": 0,
+     "hours": 24.6
+    },
+    "R013 12:33 (중소기업 청년 소득세 감면, 주제 시험 3편, 댓글 질문)": {
+     "reach": 124,
+     "views": 141,
+     "watch": 3.21,
+     "comments": 1,
+     "interactions": 2,
+     "hours": 20.6
+    },
+    "G015 19:35 (E3-B2 남은 연차 4일)": {
+     "reach": 342,
+     "views": 399,
+     "watch": 5.06,
+     "watch_ratio": 0.34,
+     "shares": 1,
+     "comments": 0,
+     "interactions": 1,
+     "hours": 13.5
+    }
+   },
+   "mixed": "12/9 아웃리치 미실행(후보만 준비, ㅇㅋ 없음)."
+  },
+  "achieved": {
+   "followers_total": false,
+   "best_reel_reach": false,
+   "avg_watch_sec": true,
+   "interactions": false
+  }
+ },
+ "2026-12-10": {
+  "reels": [
+   "S002 08:37 연말정산 서류 한 장(E4 2편)",
+   "R014 12:30 돈 흐름 해부 #1 월급 300만원(E6 1편)",
+   "G016 19:30 송년회 장소(E3-B, 캡션 첫 줄 질문)"
+  ],
+  "goals": {
+   "followers_total": 36,
+   "best_reel_reach": 11920,
+   "avg_watch_sec": 4.0,
+   "interactions": 4,
+   "rule": "팔로워 = 31 + (주간 50-31)÷남은 4일 올림 5 → 36. 도달 = 최고 9,171×1.3. 시청 4초. 반응 = 어제 3보다 높게 4"
+  },
+  "note": "12/10 09:15. 크롬 미연결로 공부·댓글 확인 못 함. 내일 C002(E5 2편, 캡션 첫 줄 질문)·R015(E6 2편 350만원 기본안 — 12/11 09:07에 R014 댓글이 250/400을 고르면 그 금액으로 다시 만듦)·G017(E3-B2 보너스 30만원)."
  }
 }
