@@ -1,13 +1,31 @@
 {
- "collected_at": "2026-12-11T08:30+09:00",
+ "collected_at": "2026-12-11T09:08+09:00",
  "account": {
   "username": "kkaeal.toon",
   "followers_count": 35,
   "follows_count": 147,
-  "media_count": 96,
+  "media_count": 97,
   "id": "30030839523173068"
  },
  "media": [
+  {
+   "id": "18111394454213657",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-10T23:45:10+0000",
+   "permalink": "https://www.instagram.com/reel/DgyXSFzBbkK/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "여러분 회사도 선물 회비 걷어요? '걷어요' / '안 걷어요' 댓글로 👇",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "views": 3,
+   "total_interactions": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 0
+  },
   {
    "id": "17983138106921058",
    "media_type": "VIDEO",
@@ -17,14 +35,14 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "송년회 장소, 너라면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 704,
+   "reach": 775,
    "saved": 0,
    "shares": 0,
-   "views": 822,
+   "views": 914,
    "total_interactions": 1,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 4915
+   "ig_reels_avg_watch_time": 5196
   },
   {
    "id": "18045105125641303",
@@ -53,14 +71,14 @@
    "like_count": 11,
    "comments_count": 0,
    "caption_head": "연말정산 1월 전에 챙길 서류, 한 장으로 정리했어요 📌 (기준일 2026년 12월 10일)",
-   "reach": 6096,
+   "reach": 6178,
    "saved": 26,
    "shares": 1,
-   "views": 8813,
+   "views": 8896,
    "total_interactions": 40,
    "likes": 11,
    "comments": 0,
-   "ig_reels_avg_watch_time": 6177
+   "ig_reels_avg_watch_time": 6180
   },
   {
    "id": "17919099600588461",
@@ -876,23 +894,6 @@
    "like_count": 0,
    "comments_count": 0,
    "caption_head": "실업급여, 하루 얼마·며칠 나올까요?",
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "views": 1,
-   "total_interactions": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "18134470597706156",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-04T09:49:53+0000",
-   "permalink": "https://www.instagram.com/p/DfULGmflc05/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_head": "K-패스 환급, 내 교통비면 얼마 돌아올까요?",
    "reach": 1,
    "saved": 0,
    "shares": 0,
