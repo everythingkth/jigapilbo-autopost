@@ -701,5 +701,13 @@
    "url": "https://www.instagram.com/reel/Dgyy45_O3k8/",
    "at": "2026-12-11T12:46:30+09:00"
   }
+ },
+ "2026-12-11_G017": {
+  "_errors": {
+   "instagram_reel": {
+    "at": "2026-12-11T19:47:07+09:00",
+    "error": "IG 최근 게시물 실패 HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"type\": \"OAuthException\", \"code\": 190, \"error_subcode\": 0, \"fbtrace_id\": \"APWbwOpDJqkoa5AxlpmSq4_\"}}"
+   }
+  }
  }
 }
