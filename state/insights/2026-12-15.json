@@ -1,30 +1,66 @@
 {
- "collected_at": "2026-12-15T09:08+09:00",
+ "collected_at": "2026-12-15T23:24+09:00",
  "account": {
   "username": "kkaeal.toon",
-  "followers_count": 37,
+  "followers_count": 44,
   "follows_count": 147,
-  "media_count": 100,
+  "media_count": 102,
   "id": "30030839523173068"
  },
  "media": [
+  {
+   "id": "18153509983562994",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-15T06:08:27+0000",
+   "permalink": "https://www.instagram.com/reel/Dg9WWGOhL7M/",
+   "like_count": 23,
+   "comments_count": 0,
+   "caption_head": "12월 31일이 지나면 올해 공제에 못 넣는 것들, 한 장으로 정리했어요 📌 (기준일 2026년 12월 11일)",
+   "reach": 10826,
+   "saved": 118,
+   "shares": 28,
+   "views": 18140,
+   "total_interactions": 166,
+   "likes": 23,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 6751
+  },
+  {
+   "id": "18132631966880973",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-15T03:07:40+0000",
+   "permalink": "https://www.instagram.com/reel/Dg9BopTBkJQ/",
+   "like_count": 1,
+   "comments_count": 0,
+   "caption_head": "월급 400만원이면 통장엔 얼마 올까요? 💸 깨알이 돈 흐름 해부 3편이에요.",
+   "reach": 144,
+   "saved": 0,
+   "shares": 0,
+   "views": 154,
+   "total_interactions": 1,
+   "likes": 1,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 2734
+  },
   {
    "id": "18124807016072336",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-15T00:06:31+0000",
    "permalink": "https://www.instagram.com/reel/Dg8s5uqhj9Y/",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "caption_head": "연말 회사 행사 하나만 없앤다면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 0,
-   "saved": 0,
-   "shares": 0,
-   "views": 0,
-   "total_interactions": 0,
-   "likes": 0,
+   "reach": 1014,
+   "saved": 1,
+   "shares": 1,
+   "views": 1226,
+   "total_interactions": 4,
+   "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 5090
   },
   {
    "id": "18124685360089796",
@@ -32,17 +68,17 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-14T21:05:46+0000",
    "permalink": "https://www.instagram.com/reel/Dg8YOOBMydR/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_head": "보너스 30만원, 너라면 어떤 조합? 번호만 댓글로 👇 (예: 1+2)",
-   "reach": 104,
+   "reach": 111,
    "saved": 0,
    "shares": 0,
-   "views": 118,
-   "total_interactions": 0,
-   "likes": 0,
+   "views": 128,
+   "total_interactions": 1,
+   "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2949
+   "ig_reels_avg_watch_time": 3056
   },
   {
    "id": "18129505363930058",
@@ -51,16 +87,16 @@
    "timestamp": "2026-12-11T03:46:20+0000",
    "permalink": "https://www.instagram.com/reel/Dgyy45_O3k8/",
    "like_count": 3,
-   "comments_count": 1,
+   "comments_count": 4,
    "caption_head": "월급 50만원 더 받으면 통장엔 얼마나 더 올까요? 💸 깨알이 돈 흐름 해부 2편, 월급 350만원이에요.",
-   "reach": 142,
+   "reach": 149,
    "saved": 0,
    "shares": 0,
-   "views": 163,
-   "total_interactions": 4,
+   "views": 177,
+   "total_interactions": 7,
    "likes": 3,
-   "comments": 1,
-   "ig_reels_avg_watch_time": 3343
+   "comments": 4,
+   "ig_reels_avg_watch_time": 4082
   },
   {
    "id": "18111394454213657",
@@ -71,14 +107,14 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "여러분 회사도 선물 회비 걷어요? '걷어요' / '안 걷어요' 댓글로 👇",
-   "reach": 108,
+   "reach": 112,
    "saved": 0,
    "shares": 0,
-   "views": 122,
+   "views": 124,
    "total_interactions": 1,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3436
+   "ig_reels_avg_watch_time": 3478
   },
   {
    "id": "17983138106921058",
@@ -89,14 +125,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "송년회 장소, 너라면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 1060,
+   "reach": 1062,
    "saved": 0,
    "shares": 0,
-   "views": 1234,
+   "views": 1236,
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 5418
+   "ig_reels_avg_watch_time": 5413
   },
   {
    "id": "18045105125641303",
@@ -107,14 +143,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "입사 2년차 깨알이 월급 300만원, 통장에 오기 전 어디로 빠질까요? 💸",
-   "reach": 114,
+   "reach": 115,
    "saved": 1,
    "shares": 0,
-   "views": 127,
+   "views": 129,
    "total_interactions": 3,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2131
+   "ig_reels_avg_watch_time": 2117
   },
   {
    "id": "18356303554267424",
@@ -128,11 +164,11 @@
    "reach": 6297,
    "saved": 27,
    "shares": 1,
-   "views": 9090,
+   "views": 9096,
    "total_interactions": 41,
    "likes": 11,
    "comments": 0,
-   "ig_reels_avg_watch_time": 6189
+   "ig_reels_avg_watch_time": 6193
   },
   {
    "id": "17919099600588461",
@@ -150,7 +186,7 @@
    "total_interactions": 5,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 5110
+   "ig_reels_avg_watch_time": 5106
   },
   {
    "id": "17877467871602009",
@@ -159,16 +195,16 @@
    "timestamp": "2026-12-09T03:33:35+0000",
    "permalink": "https://www.instagram.com/reel/Dgtn1P7BpGd/",
    "like_count": 2,
-   "comments_count": 1,
+   "comments_count": 2,
    "caption_head": "입사 2년차 깨알이 동기, 중소기업 다니는데 소득세 감면 신청서를 안 냈대요 😮",
-   "reach": 134,
+   "reach": 135,
    "saved": 1,
    "shares": 0,
-   "views": 151,
-   "total_interactions": 4,
+   "views": 152,
+   "total_interactions": 5,
    "likes": 2,
-   "comments": 1,
-   "ig_reels_avg_watch_time": 3175
+   "comments": 2,
+   "ig_reels_avg_watch_time": 3447
   },
   {
    "id": "18069676901544143",
@@ -186,7 +222,7 @@
    "total_interactions": 1,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3399
+   "ig_reels_avg_watch_time": 3388
   },
   {
    "id": "18590613121075546",
@@ -197,14 +233,14 @@
    "like_count": 2,
    "comments_count": 2,
    "caption_head": "입사 2년차 깨알이에게 연말 선물로 회사가 딱 하나만 준대요. 뭘 고를까?",
-   "reach": 1076,
+   "reach": 1078,
    "saved": 0,
    "shares": 0,
-   "views": 1339,
+   "views": 1341,
    "total_interactions": 4,
    "likes": 2,
    "comments": 2,
-   "ig_reels_avg_watch_time": 6718
+   "ig_reels_avg_watch_time": 6713
   },
   {
    "id": "18088344473331557",
@@ -215,14 +251,14 @@
    "like_count": 3,
    "comments_count": 0,
    "caption_head": "입사 2년차 깨알이 동기들이 올해 연말정산에서 가장 많이 놓치는 4가지 🗓️",
-   "reach": 264,
+   "reach": 265,
    "saved": 0,
    "shares": 0,
-   "views": 313,
+   "views": 314,
    "total_interactions": 3,
    "likes": 3,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3739
+   "ig_reels_avg_watch_time": 3748
   },
   {
    "id": "18118592206858549",
@@ -233,14 +269,14 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "연말정산 공제, 한 장으로 정리했어요 📌 (기준일 2026년 12월 8일)",
-   "reach": 111,
+   "reach": 113,
    "saved": 0,
    "shares": 0,
-   "views": 143,
+   "views": 146,
    "total_interactions": 1,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3872
+   "ig_reels_avg_watch_time": 3885
   },
   {
    "id": "18037637618681989",
@@ -258,7 +294,7 @@
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 7453
+   "ig_reels_avg_watch_time": 7447
   },
   {
    "id": "18121480528812226",
@@ -276,7 +312,7 @@
    "total_interactions": 7,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2927
+   "ig_reels_avg_watch_time": 2924
   },
   {
    "id": "17961027363294316",
@@ -294,7 +330,7 @@
    "total_interactions": 5,
    "likes": 4,
    "comments": 0,
-   "ig_reels_avg_watch_time": 6749
+   "ig_reels_avg_watch_time": 6745
   },
   {
    "id": "18168302779494225",
@@ -308,11 +344,11 @@
    "reach": 474,
    "saved": 4,
    "shares": 0,
-   "views": 555,
+   "views": 557,
    "total_interactions": 7,
    "likes": 3,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3540
+   "ig_reels_avg_watch_time": 3534
   },
   {
    "id": "17895134967458723",
@@ -323,14 +359,14 @@
    "like_count": 6,
    "comments_count": 4,
    "caption_head": "입사 2년차 깨알이, 오늘도 칼퇴 성공! 퇴근 후 2시간, 딱 하나만 할 수 있다면?",
-   "reach": 1165,
+   "reach": 1166,
    "saved": 1,
    "shares": 1,
-   "views": 1293,
+   "views": 1294,
    "total_interactions": 12,
    "likes": 6,
    "comments": 4,
-   "ig_reels_avg_watch_time": 4663
+   "ig_reels_avg_watch_time": 4659
   },
   {
    "id": "18155453971514798",
@@ -341,14 +377,14 @@
    "like_count": 3,
    "comments_count": 0,
    "caption_head": "매달 나가는 학자금 상환액… 깨알이 통장에서 빠져나간 이 돈, 연말정산에서 돌려받을 수 있을까? 🎓",
-   "reach": 129,
+   "reach": 130,
    "saved": 0,
    "shares": 0,
-   "views": 143,
+   "views": 145,
    "total_interactions": 3,
    "likes": 3,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2020
+   "ig_reels_avg_watch_time": 2035
   },
   {
    "id": "18023510669738758",
@@ -359,14 +395,14 @@
    "like_count": 3,
    "comments_count": 0,
    "caption_head": "입사 2년차 깨알이 통장에 연말 보너스 100만원이 들어온다면? 딱 한 곳에만 쓸 수 있어요.",
-   "reach": 151,
+   "reach": 152,
    "saved": 0,
    "shares": 0,
-   "views": 165,
+   "views": 166,
    "total_interactions": 3,
    "likes": 3,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3204
+   "ig_reels_avg_watch_time": 3268
   },
   {
    "id": "18234182788330944",
@@ -377,14 +413,14 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "깨알이 새 안경 30만원… 이것도 연말정산에 들어갈까? 👓",
-   "reach": 106,
+   "reach": 107,
    "saved": 1,
    "shares": 0,
-   "views": 119,
+   "views": 120,
    "total_interactions": 2,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 1642
+   "ig_reels_avg_watch_time": 1659
   },
   {
    "id": "18646258774029651",
@@ -398,11 +434,11 @@
    "reach": 9171,
    "saved": 1,
    "shares": 8,
-   "views": 13138,
+   "views": 13140,
    "total_interactions": 18,
    "likes": 7,
    "comments": 2,
-   "ig_reels_avg_watch_time": 11102
+   "ig_reels_avg_watch_time": 11101
   },
   {
    "id": "18402007939160751",
@@ -413,14 +449,14 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "12월, 깨알이 통장으로 연말정산 전에 뭘 더 할 수 있을까 🤔",
-   "reach": 107,
+   "reach": 108,
    "saved": 0,
    "shares": 0,
-   "views": 124,
+   "views": 125,
    "total_interactions": 1,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2622
+   "ig_reels_avg_watch_time": 2628
   },
   {
    "id": "18130192456899376",
@@ -449,14 +485,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "엄마가 올해 알바를 하셨대요. 깨알이 연말정산에 엄마를 넣어도 될까요? 🤔",
-   "reach": 111,
+   "reach": 112,
    "saved": 0,
    "shares": 0,
-   "views": 126,
+   "views": 130,
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2116
+   "ig_reels_avg_watch_time": 2227
   },
   {
    "id": "18112108769275293",
@@ -869,40 +905,6 @@
    "views": 5,
    "total_interactions": 2,
    "likes": 2,
-   "comments": 0
-  },
-  {
-   "id": "18115711396846163",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-06T23:39:53+0000",
-   "permalink": "https://www.instagram.com/p/DfazrZnlert/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_head": "월세 꼬박꼬박 냈는데 전입신고를 안 했다면, 월세 세액공제는 어떻게 될까요?",
-   "reach": 4,
-   "saved": 0,
-   "shares": 0,
-   "views": 5,
-   "total_interactions": 1,
-   "likes": 1,
-   "comments": 0
-  },
-  {
-   "id": "17927511864200824",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-06T09:38:56+0000",
-   "permalink": "https://www.instagram.com/p/DfZTcBtm4qU/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_head": "10월 물가 2.8%, 내 장바구니에서는 뭐가 올랐을까요?",
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "views": 1,
-   "total_interactions": 0,
-   "likes": 0,
    "comments": 0
   }
  ]
