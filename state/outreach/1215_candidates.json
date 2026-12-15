@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-15",
+ "slot": "19:45 (목표 팔로우 20·댓글 20)",
+ "method": "12/9 후보(실행 전) 팔로우 13·댓글 7 + 12/15 공부 때 캡션을 읽은 6곳 댓글·7곳 팔로우. 실행 직전에 팔로우 여부·게시물 2주 안인지 다시 확인.",
+ "shortfall": {
+  "follows": "20/20",
+  "comments": "13/20",
+  "reason": "오늘 공부에서 페이지를 약 60회 열어 요청 제한 위험 때문에 새 검색을 줄임. 19:45 크롬 자바스크립트·페이지 읽기가 '어느 페이지인지 모름' 오류로 계속 실패해 캡션 추가 확인 못 함. clover._.10000은 이미 우리 계정 댓글이 있어 제외."
+ },
+ "follows": [
+  "cider.toon_mag",
+  "yoon.german",
+  "doduni_",
+  "moa._youn",
+  "ggang_bubu",
+  "si.taeng_",
+  "naon_zip",
+  "puru_beko_",
+  "surisuri_ari",
+  "_mal.rang_",
+  "stressful_goguma",
+  "moamoazzi",
+  "antshilok",
+  "today_somopoom",
+  "hanmadi.toon",
+  "geut__ta",
+  "byabya.here",
+  "a_kong.toon",
+  "money.lap.log",
+  "gonggamintoon"
+ ],
+ "comments": [
+  {
+   "account": "cider.toon_mag",
+   "post": "DgZYnb_E0_h",
+   "text": "월급은 못 올려 준다더니 벤츠라니 ㅋㅋ 직원들 표정이 눈에 선해요. 4화 기다릴게요",
+   "sha16": "39ee94792ab21279"
+  },
+  {
+   "account": "yoon.german",
+   "post": "DgkJWn4E4NH",
+   "text": "폐급씨 행보가 매번 상상 이상이네요 ㅋㅋ 힐링툰으로 마무리 못 하셔도 다음 에피소드 기대할게요",
+   "sha16": "1313d6c325fa649e"
+  },
+  {
+   "account": "doduni_",
+   "post": "DgW0e14BN1t",
+   "text": "얼마로 시작하느냐보다 돈을 대하는 태도가 중요하다는 말 오래 남을 것 같아요. 비교 안 하고 우리 속도대로, 저도 새겨둘게요 🤍",
+   "sha16": "036fc5afa552e6a7"
+  },
+  {
+   "account": "moa._youn",
+   "post": "DgPWdebSVfS",
+   "text": "주말에 날 잡고 하나씩 체크하라는 말 딱 필요했어요. 미리보기부터 열어볼게요!",
+   "sha16": "a4e8737222f9c040"
+  },
+  {
+   "account": "ggang_bubu",
+   "post": "Dgm9P06E00N",
+   "text": "남들 평균 말고 작년의 우리랑 비교하자는 말 너무 좋네요. 숫자에 기준 시점까지 적어 주셔서 믿음 가요",
+   "sha16": "0e98fc7e8c45f9ff"
+  },
+  {
+   "account": "si.taeng_",
+   "post": "DgfGwICvKTn",
+   "text": "월급 260만원으로 1억이라니 대단해요. 월말마다 가계부 결산하는 루틴, 저도 따라 해보고 싶어요",
+   "sha16": "d6e5678a69af6dee"
+  },
+  {
+   "account": "naon_zip",
+   "post": "DgjFJ8xPNNU",
+   "text": "회사에서 자아를 찾지 않겠다는 말 너무 공감돼요 ㅋㅋ 퇴근 후의 나를 지키는 게 최고죠",
+   "sha16": "500908f87f134e9c"
+  },
+  {
+   "account": "today_somopoom",
+   "post": "Dgm2paENaIO",
+   "text": "뼈 빠지게 일했는데 내 몫은 동전 한 닢이라니 ㅠㅠ 연말 성과급 시즌이라 더 와닿네요. 우리 회사 얘기 같아서 조용히 손 들고 갑니다 🙋",
+   "sha16": "d91d22974230c0c4"
+  },
+  {
+   "account": "hanmadi.toon",
+   "post": "Dg2u63tzf2R",
+   "text": "바짝 붙어서 경적까지 울리더니 결국 밀린 주차비 18만 6천 원이라니 ㅋㅋ 사이다 결말이네요. 저도 이런 뒤차 만나 본 적 있어서 더 시원해요",
+   "sha16": "6b9568cc679a9cdb"
+  },
+  {
+   "account": "geut__ta",
+   "post": "Dg2S5epTaIu",
+   "text": "신입님 이야기 3편까지 오니까 뒷골 찌릿하신 게 확 와닿아요 🥲 내일 막편 기다릴게요!",
+   "sha16": "d3fc40666c94fe83"
+  },
+  {
+   "account": "byabya.here",
+   "post": "DgceQYWyo-X",
+   "text": "차 안에서 담배 연기라니 비흡연자는 정말 힘들죠 ㅠㅠ 냄새 안 난다는 건 본인 생각뿐이라는 말에 공감해요",
+   "sha16": "c822f07283ba3925"
+  },
+  {
+   "account": "a_kong.toon",
+   "post": "DgcC3UdSBrW",
+   "text": "사직서에 그냥 금요일 적을 뻔한 거 저도 그랬을 것 같아요 😶 짹콩이가 말려 줘서 다행이에요. 퇴사 준비 응원할게요!",
+   "sha16": "5e4cae89427d4225"
+  },
+  {
+   "account": "money.lap.log",
+   "post": "DgwEZCyJkgp",
+   "text": "평균 4억 9,799만 원 보고 철렁했는데 속으면 안 된다는 첫 줄에 바로 안심했어요 ㅋㅋ 기준 시점까지 적어 주셔서 좋네요",
+   "sha16": "aa5845a9cea58141"
+  }
+ ]
+}
