@@ -718,11 +718,10 @@
   }
  },
  "2026-12-12_R016": {
-  "_errors": {
-   "instagram_reel": {
-    "at": "2026-12-15T06:04:35+09:00",
-    "error": "IG 최근 게시물 실패 HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"type\": \"OAuthException\", \"code\": 190, \"error_subcode\": 0, \"fbtrace_id\": \"A1RBD1qMGIOK1ER1GM1o1sZ\"}}"
-   }
+  "instagram_reel": {
+   "id": "18132631966880973",
+   "url": "https://www.instagram.com/reel/Dg9BopTBkJQ/",
+   "at": "2026-12-15T12:07:48+09:00"
   }
  },
  "2026-12-12_G018": {
