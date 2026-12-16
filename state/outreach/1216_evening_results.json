@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-16",
+ "approved": "사장님 20:46 ㅇㅋ",
+ "ran": "20:47~21:25 KST, 각 1분 이상 간격",
+ "follows_done": [
+  "adulkid",
+  "hyeonii_money",
+  "we_receipt_",
+  "donbongee_",
+  "don.nyong2",
+  "shwan_tip",
+  "gaedaeri_ant",
+  "rgwajangnim",
+  "c.ori.money",
+  "moru_diary_",
+  "hello.butty",
+  "hi_habbing",
+  "ggaegurong",
+  "simdrunken",
+  "jjik._.toon",
+  "hamburo_sangsa",
+  "leveraging_underdog",
+  "jules_pados",
+  "ppoeot_"
+ ],
+ "follows_count": 19,
+ "following_after": "161→180",
+ "comments_done": [
+  {
+   "account": "hello.butty",
+   "post": "Dg9-n3mB-hL",
+   "sha16": "3f0cde8ec07123c1",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "leveraging_underdog",
+   "post": "Dg9GtkYgYKt",
+   "sha16": "fa75bcb11d3ad8e7",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "ggaegurong",
+   "post": "Dg6AbKTE7X9",
+   "sha16": "ea5703b8bcccabd0",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "simdrunken",
+   "post": "Dg_UgLNy6LH",
+   "sha16": "b6df21431c65fce2",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "jjik._.toon",
+   "post": "Dg_o-KQMJYr",
+   "sha16": "be1b43bd99926c18",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "hyeonii_money",
+   "post": "Dg6OS2OHccw",
+   "sha16": "2b91822e273796ab",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "jules_pados",
+   "post": "Dg6FSe8kdou",
+   "sha16": "8e80807fc0cab8c8",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "hi_habbing",
+   "post": "Dg4_g_7GvN0",
+   "sha16": "f918995ed18bb933",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "moru_diary_",
+   "post": "Dg4nzWhn8_9",
+   "sha16": "4e0cce754fa3857e",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "rgwajangnim",
+   "post": "Dg_ylHeyTnu",
+   "sha16": "f7d96bd1bb2a3157",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "hamburo_sangsa",
+   "post": "DhAZLMHg1KS",
+   "sha16": "66b0a95fb26215f2",
+   "hash_match": true,
+   "shown_after_post": true
+  }
+ ],
+ "comments_skipped": [
+  {
+   "account": "adulkid",
+   "post": "DgriPCYE5GH",
+   "reason": "게시물 댓글 기능 제한됨(작성자 설정) — 팔로우만"
+  }
+ ],
+ "warnings": "활동 제한·나중에 다시 시도 경고 없음",
+ "note": "jjik._.toon 입력 때 'ㅠㅠ'를 'ㅜㅜ'로 잘못 입력 → 해시 불일치로 발견, 지우고 저장 문구로 다시 입력해 일치 확인 후 게시"
+}
