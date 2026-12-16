@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-16",
+ "slot": "19:45 (목표 팔로우 20·댓글 20)",
+ "method": "내 팔로잉 157명 목록을 먼저 뽑아 이미 팔로우한 계정 제외(비교군 similar 대부분 이미 팔로우). #직장인툰·#재테크툰·#사회초년생재테크 최근 게시물과 비교군 미팔로우 계정에서 게시물을 직접 열어 캡션을 끝까지 읽음. 페이지 약 68회.",
+ "shortfall": {
+  "follows": "19/20",
+  "comments": "12/20",
+  "reason": "캡션을 읽은 게시물 중 광고·협찬(pumpvine_toon·reading_to_mind·taengstar_), '댓글 남기면 DM' 유도(donbongee_·don.nyong2·we_receipt_), 종목 언급(gaedaeri_ant 하이닉스·catbubu_money soxl), 자기 강의 홍보(c.ori.money)는 댓글 제외 → 팔로우만. ppoeot_는 캡션이 한 줄뿐이라 내용 확인이 부족해 댓글 제외. 요청 제한 위험 때문에 페이지 100회 안에서 멈춤."
+ },
+ "follows": [
+  "adulkid",
+  "hyeonii_money",
+  "we_receipt_",
+  "donbongee_",
+  "don.nyong2",
+  "shwan_tip",
+  "gaedaeri_ant",
+  "rgwajangnim",
+  "c.ori.money",
+  "moru_diary_",
+  "hello.butty",
+  "hi_habbing",
+  "ggaegurong",
+  "simdrunken",
+  "jjik._.toon",
+  "hamburo_sangsa",
+  "leveraging_underdog",
+  "jules_pados",
+  "ppoeot_"
+ ],
+ "comments": [
+  {
+   "account": "hello.butty",
+   "post": "Dg9-n3mB-hL",
+   "text": "'상대가 얼마나 잘하는지보다 내가 뭘 더 할 수 있을지' 이 말 저장해 둘게요. 비교하다 불안해질 때 딱 필요한 얘기였어요",
+   "sha16": "3f0cde8ec07123c1"
+  },
+  {
+   "account": "leveraging_underdog",
+   "post": "Dg9GtkYgYKt",
+   "text": "사무실에서 한 다짐이 바깥 공기를 못 버티는 거 너무 공감돼요 ㅋㅋ 날 풀리면 국밥 꼭 드시길!",
+   "sha16": "fa75bcb11d3ad8e7"
+  },
+  {
+   "account": "ggaegurong",
+   "post": "Dg6AbKTE7X9",
+   "text": "괴담이 매일 쏟아지는 신입이라니 ㅋㅋ 제보 사연인데 어디선가 본 사람 같아서 더 웃겨요",
+   "sha16": "ea5703b8bcccabd0"
+  },
+  {
+   "account": "simdrunken",
+   "post": "Dg_UgLNy6LH",
+   "text": "니가먼대 한마디에 출근 의지가 사라졌어요 ㅋㅋ 그래도 오늘도 출근했습니다",
+   "sha16": "b6df21431c65fce2"
+  },
+  {
+   "account": "jjik._.toon",
+   "post": "Dg_o-KQMJYr",
+   "text": "출근길부터 이러면 하루가 너무 길잖아요 ㅠㅠ 찍찍쥐 오늘은 무사히 퇴근했길",
+   "sha16": "be1b43bd99926c18"
+  },
+  {
+   "account": "adulkid",
+   "post": "DgriPCYE5GH",
+   "text": "12월에 한 번에 넣어도 된다는 것보다 '결정세액부터 확인' 순서가 제일 도움 됐어요. 55세 전 큰돈 계획도 꼭 체크할게요",
+   "sha16": "684be02e52fc5f75"
+  },
+  {
+   "account": "hyeonii_money",
+   "post": "Dg6OS2OHccw",
+   "text": "연금저축만으로는 600만원까지라는 거 헷갈리기 쉬운데 딱 정리해 주셨네요. IRP 중도 인출 제한까지 같이 적어 주셔서 좋아요",
+   "sha16": "2b91822e273796ab"
+  },
+  {
+   "account": "jules_pados",
+   "post": "Dg6FSe8kdou",
+   "text": "손목 걱정되는 쪽에 한 표예요! 8화 분량 너무 좋았어요, 무리하지 마시고 9화 기다릴게요",
+   "sha16": "8e80807fc0cab8c8"
+  },
+  {
+   "account": "hi_habbing",
+   "post": "Dg4_g_7GvN0",
+   "text": "'일을 잘하고 싶은 마음보다 혼나지 않고 싶은 마음이 커졌다'는 말이 너무 아프게 와닿아요. 2편에서는 꼭 믿어주는 사람이었으면 좋겠어요",
+   "sha16": "f918995ed18bb933"
+  },
+  {
+   "account": "moru_diary_",
+   "post": "Dg4nzWhn8_9",
+   "text": "첫인상 얘기 너무 솔직해서 공감됐어요 ㅋㅋ 다음 후기도 기다릴게요",
+   "sha16": "4e0cce754fa3857e"
+  },
+  {
+   "account": "rgwajangnim",
+   "post": "Dg_ylHeyTnu",
+   "text": "짝수년생 무료 검진 마감이 12월 31일인 거 처음 알았어요. 댓글 정리까지 깔끔해서 보내주기 좋네요",
+   "sha16": "f7d96bd1bb2a3157"
+  },
+  {
+   "account": "hamburo_sangsa",
+   "post": "DhAZLMHg1KS",
+   "text": "무섭다에 결재합니다 ㅋㅋ 전화 한 통에 메모 3장, 너무 신입 시절 저예요",
+   "sha16": "66b0a95fb26215f2"
+  }
+ ]
+}
