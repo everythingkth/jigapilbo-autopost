@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-17",
+ "slot": "19:45 (목표 팔로우 20·댓글 20)",
+ "method": "팔로잉 180+기존 아웃리치 파일 제외(203개). #직장인툰·#월급관리·#회사생활툰 최근 게시물과 그 댓글 작성 계정에서 게시물을 직접 열어 캡션 끝까지 읽음. 페이지 약 36회.",
+ "shortfall": {
+  "follows": "19/20",
+  "comments": "15/20",
+  "reason": "댓글 제외: '댓글 남기면 DM' 유도(na_rongrong_ '정리', youthmoneynote '장려금', tax_goldspanner '초년생'), 종목 추천(alt__er__love_ M7·나스닥), 사주 앱 홍보(babpuri.story). 이미 팔로우 중(pocket_true·bab.toon·taengstar_·economy.notes·money.lap.log) 제외. sosohan.toon00(6.9만)·gag.ssul은 게시물을 아직 안 읽어 팔로우만."
+ },
+ "follows": [
+  "oopsfox.toon",
+  "save.my.salary",
+  "chi.up_",
+  "moaring.exe",
+  "onnee.home",
+  "9to6.toon",
+  "ddo_grut",
+  "officevillain_toon",
+  "dachae_office",
+  "monggeun.toon",
+  "its_pearlkat",
+  "bolbbang.toon",
+  "sudal.worklog",
+  "geu.sai",
+  "book_fisher",
+  "na_rongrong_",
+  "youthmoneynote",
+  "sosohan.toon00",
+  "gag.ssul"
+ ],
+ "comments": [
+  {
+   "account": "oopsfox.toon",
+   "post": "DhCib_fs3A9",
+   "text": "3만 3천원 합쳐서 수첩 꺼내는 폭스 최고예요 ㅋㅋ 저는 대놓고 말한다 👍 쪽이에요",
+   "sha16": "85f33914d25696ff"
+  },
+  {
+   "account": "save.my.salary",
+   "post": "Dg9Xi8rE9TG",
+   "text": "카드 사용액이 총급여 25%를 넘었는지부터 보라는 순서가 좋네요. 12월 안에 챙길 것만 모아 주셔서 체크하기 편해요",
+   "sha16": "e63b142588b4cd77"
+  },
+  {
+   "account": "chi.up_",
+   "post": "DhCxmLTTCTj",
+   "text": "이자 없이 72개월이면 9,000만원이라 8개월 더 필요하다는 계산이 딱 와닿아요. 월복리 3%면 6개월 줄어드는 비교까지 있어서 좋네요",
+   "sha16": "a2a30df6340659ef"
+  },
+  {
+   "account": "moaring.exe",
+   "post": "DhCw4mUPoWx",
+   "text": "고정·변동·저축을 나눠 보여 주시니 한눈에 들어와요. 지출 많은 달에도 저축 300만원 지키신 게 대단해요!",
+   "sha16": "c9feb57e29a032b7"
+  },
+  {
+   "account": "onnee.home",
+   "post": "DhAi7jTOBTI",
+   "text": "저는 3번 '월급날도 특별하지 않은 하루'가 제일 어려울 것 같아요 ㅋㅋ 월급날마다 꺼내 보기 좋은 목록이에요",
+   "sha16": "b08ae8a00582d8be"
+  },
+  {
+   "account": "9to6.toon",
+   "post": "DhCzqJ3CZRZ",
+   "text": "내 아이디어가 '나 때는 말이야'로 나오는 순간 너무 화나요 ㅋㅋ 회의록이 어떻게 이상한지 내일 2화 기다릴게요",
+   "sha16": "0f7a1c73f04e073a"
+  },
+  {
+   "account": "ddo_grut",
+   "post": "DhAwHDztLgU",
+   "text": "아픈 날 출근하면 하루가 두 배로 길죠 ㅠㅠ 따뜻하게 챙기시고 감기 얼른 떨어지길 바라요",
+   "sha16": "5926edc095b66135"
+  },
+  {
+   "account": "officevillain_toon",
+   "post": "Dg_LXRYEwyM",
+   "text": "월급 받고 만든 자료라 회사 거라면 팀장님 개인 계좌는 더 말이 안 되죠 ㅋㅋ 마지막 '제가 왜 그만둬요?'가 제일 시원했어요",
+   "sha16": "bb72228909ac6d7b"
+  },
+  {
+   "account": "dachae_office",
+   "post": "Dg4qJFdE-EC",
+   "text": "반년 만에 후배 등장이라니 다음 화가 제일 궁금해요! 강약약강 대리님 얘기는 보는 저도 속이 시원했어요",
+   "sha16": "eeff7c7bc2e3bedf"
+  },
+  {
+   "account": "monggeun.toon",
+   "post": "Dg6J35Qki9l",
+   "text": "팀장님 차에서 한 블록 전에 내리는 마음 너무 알 것 같아요 ㅠㅠ 1화부터 보고 싶어지네요",
+   "sha16": "10a88af9bb9e20d0"
+  },
+  {
+   "account": "its_pearlkat",
+   "post": "Dg4gbfzEqB4",
+   "text": "탕비실 간식부터 사라진다는 댓글들 보니 다들 비슷하네요 ㅋㅋ 여섯 가지 신호 중에 몇 번째인지 세어 보게 돼요",
+   "sha16": "735f5ed4a4c80970"
+  },
+  {
+   "account": "bolbbang.toon",
+   "post": "DhAhlJfy5hn",
+   "text": "내 연차인데 쓰지 말라니 ㅠㅠ 오늘 모습이라니 더 속상하네요. 남은 연차는 꼭 지키시길요!",
+   "sha16": "0c67c256d47e85b4"
+  },
+  {
+   "account": "sudal.worklog",
+   "post": "Dg7qKnaTG8R",
+   "text": "'잠깐 와볼래요?'에 커피 타는 중이라고 답하는 수달 솔직함이 너무 귀여워요 ☕ 다음 화도 기다릴게요",
+   "sha16": "7ae50d42d9b4a569"
+  },
+  {
+   "account": "geu.sai",
+   "post": "DgtKt04CI0B",
+   "text": "창문 하나 여는 것도 눈치 보이는 그 공기 너무 공감돼요 ㅠㅠ 부장님 한마디가 뭐였을지 다음 편 기다릴게요",
+   "sha16": "9e88ff459bb3d8d6"
+  },
+  {
+   "account": "book_fisher",
+   "post": "DgwleRCk6GG",
+   "text": "추팀장 등장하자마자 든든해요 🔥 일간 구뜨리로 인연 얘기 나오는 거 기다릴게요",
+   "sha16": "6152d2db6a9140a9"
+  }
+ ]
+}
