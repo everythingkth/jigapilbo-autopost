@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-17",
+ "approved": "사장님 20:29 ㅇㅋ",
+ "ran": "20:30~21:10 KST, 각 1분 이상 간격",
+ "follows_done": [
+  "oopsfox.toon",
+  "save.my.salary",
+  "chi.up_",
+  "moaring.exe",
+  "onnee.home",
+  "9to6.toon",
+  "ddo_grut",
+  "officevillain_toon",
+  "dachae_office",
+  "monggeun.toon",
+  "its_pearlkat",
+  "bolbbang.toon",
+  "sudal.worklog",
+  "geu.sai",
+  "book_fisher",
+  "na_rongrong_",
+  "youthmoneynote",
+  "sosohan.toon00",
+  "gag.ssul"
+ ],
+ "follows_count": 19,
+ "following_after": "180→199",
+ "followers_after": 70,
+ "comments_done": [
+  {
+   "account": "oopsfox.toon",
+   "post": "DhCib_fs3A9",
+   "sha16": "85f33914d25696ff",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "save.my.salary",
+   "post": "Dg9Xi8rE9TG",
+   "sha16": "e63b142588b4cd77",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "chi.up_",
+   "post": "DhCxmLTTCTj",
+   "sha16": "a2a30df6340659ef",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "moaring.exe",
+   "post": "DhCw4mUPoWx",
+   "sha16": "c9feb57e29a032b7",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "onnee.home",
+   "post": "DhAi7jTOBTI",
+   "sha16": "b08ae8a00582d8be",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "9to6.toon",
+   "post": "DhCzqJ3CZRZ",
+   "sha16": "0f7a1c73f04e073a",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "ddo_grut",
+   "post": "DhAwHDztLgU",
+   "sha16": "5926edc095b66135",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "officevillain_toon",
+   "post": "Dg_LXRYEwyM",
+   "sha16": "bb72228909ac6d7b",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "dachae_office",
+   "post": "Dg4qJFdE-EC",
+   "sha16": "eeff7c7bc2e3bedf",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "monggeun.toon",
+   "post": "Dg6J35Qki9l",
+   "sha16": "10a88af9bb9e20d0",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "its_pearlkat",
+   "post": "Dg4gbfzEqB4",
+   "sha16": "735f5ed4a4c80970",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "bolbbang.toon",
+   "post": "DhAhlJfy5hn",
+   "sha16": "0c67c256d47e85b4",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "sudal.worklog",
+   "post": "Dg7qKnaTG8R",
+   "sha16": "7ae50d42d9b4a569",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "geu.sai",
+   "post": "DgtKt04CI0B",
+   "sha16": "9e88ff459bb3d8d6",
+   "hash_match": true,
+   "shown_after_post": true
+  },
+  {
+   "account": "book_fisher",
+   "post": "DgwleRCk6GG",
+   "sha16": "6152d2db6a9140a9",
+   "hash_match": true,
+   "shown_after_post": true
+  }
+ ],
+ "comments_skipped": [],
+ "warnings": "활동 제한·나중에 다시 시도 경고 없음"
+}
