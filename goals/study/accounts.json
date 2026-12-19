@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "band_rule": "비슷한 규모 = 경제·재테크·생활돈 계정 중 팔로워가 우리 단계의 비교 구간에 드는 곳. 우리 팔로워 100 미만: 1~5,000 / 100~1,000: 100~1만 / 1,000~1만: 1,000~5만 / 1만 이상: 우리의 0.3~3배. 우리 팔로워가 구간을 넘으면 다음 날 목록을 다시 짠다. 2주 넘게 릴스가 없거나 구간을 벗어난 계정은 새 계정으로 바꿔 항상 30개 유지.",
- "our_followers": 87,
+ "our_followers": 95,
  "accounts": [
   [
    "salary.recipe",
@@ -128,7 +128,7 @@
   "similar_1_5000": [
    [
     "donbongee_",
-    3301
+    3712
    ],
    [
     "dotori_economics",
@@ -140,7 +140,7 @@
    ],
    [
     "don.nyong2",
-    566
+    1391
    ],
    [
     "gamjya.money",
@@ -164,7 +164,7 @@
    ],
    [
     "moneychefkr",
-    1685
+    1698
    ],
    [
     "good_mons",
@@ -172,7 +172,7 @@
    ],
    [
     "money_siba",
-    40
+    58
    ],
    [
     "donmama_money",
@@ -180,7 +180,7 @@
    ],
    [
     "altton_egg",
-    512
+    590
    ],
    [
     "manwon_lab",
@@ -204,7 +204,7 @@
    ],
    [
     "doit_jaemu",
-    315
+    471
    ],
    [
     "1000_berry",
@@ -224,7 +224,7 @@
    ],
    [
     "gonggamintoon",
-    1200
+    1223
    ],
    [
     "ssuggi._",
@@ -248,7 +248,7 @@
    ],
    [
     "a_kong.toon",
-    422
+    477
    ],
    [
     "byabya.here",
@@ -260,7 +260,7 @@
    ],
    [
     "money.lap.log",
-    1028
+    2050
    ],
    [
     "richmozzi_2026",
@@ -268,7 +268,7 @@
    ],
    [
     "tori_moneytree",
-    294
+    293
    ],
    [
     "bugged_bird",
@@ -284,7 +284,7 @@
    ],
    [
     "dink_money_toon",
-    440
+    495
    ],
    [
     "n_jabi_",
@@ -304,7 +304,7 @@
    ],
    [
     "kangmuji_toon",
-    591
+    711
    ],
    [
     "dabu_toon",
@@ -324,7 +324,7 @@
    ],
    [
     "bangjeoni.zip",
-    1291
+    1298
    ],
    [
     "jugomy_",
@@ -372,7 +372,7 @@
    ],
    [
     "9to6.toon",
-    35
+    37
    ]
   ],
   "mid_10k_100k": [
@@ -544,7 +544,7 @@
    "gooooseok": "릴스 2025 이후 없음(12/8 교체)",
    "cheongjeul": "최근 릴스가 광고·수능·여행 위주로 방향 안 맞음(12/8 교체)"
   },
-  "note": "12/19: 비교군 95/100(비슷 62·중간 16·초거대 17). chammat.toon 5천 초과로 out_of_band 이동. nozip_toon·anne_officetoon 2주 넘게 새 릴스 없음 → 다음 회차 교체. 초거대·중간 부족분은 backup에서 채울 예정.",
+  "note": "12/20: 비교군 95/100 유지. 교체 후보(2주 넘게 릴스 없음·비공개): tori_moneytree·bangjeoni.zip·a_kong.toon·pocket_true·danbaek.toon·money_siba + 12/19의 nozip_toon·anne_officetoon. 다음 회차에 backup·신규로 교체.",
   "backup": [
    [
     "jiin_unni",
