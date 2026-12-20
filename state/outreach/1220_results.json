@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-20",
+ "approved": "2026-12-20 20:24 사장님 'ㅇ'",
+ "run": "20:26~21:15 KST, 간격 약 1분",
+ "results": [
+  {
+   "n": 1,
+   "account": "ssul.tokki",
+   "post": "DhCRSvbH02k",
+   "follow": true,
+   "comment": true,
+   "sha16": "08caef9808ac48f5",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 2,
+   "account": "fori_fall",
+   "post": "DhC8xqlk5Us",
+   "follow": true,
+   "comment": true,
+   "sha16": "79a38337e1bdf33a",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 3,
+   "account": "appa.to.work",
+   "post": "DhE07FXI0mH",
+   "follow": true,
+   "comment": true,
+   "sha16": "21bfdd7d3ad3869f",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 4,
+   "account": "hati0902",
+   "post": "DhF0ZDEJsm4",
+   "follow": true,
+   "comment": true,
+   "sha16": "6bbd33588b5e9e6b",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 5,
+   "account": "sokmal.kong",
+   "post": "DhFTY4Cz8qT",
+   "follow": true,
+   "comment": true,
+   "sha16": "da4cd232a28aeeb4",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 6,
+   "account": "junee_toon",
+   "post": "DhAFrElGOBS",
+   "follow": true,
+   "comment": true,
+   "sha16": "d1b4c770060c497f",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 7,
+   "account": "yejin3n",
+   "post": "DhBn1_FSqlI",
+   "follow": true,
+   "comment": true,
+   "sha16": "2b6092918969348f",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 8,
+   "account": "ban.jinsim",
+   "post": "DhAm231pYGm",
+   "follow": true,
+   "comment": true,
+   "sha16": "5326859a12e75f8e",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 9,
+   "account": "donsil_munji",
+   "post": "DhF5xDinVWv",
+   "follow": true,
+   "comment": true,
+   "sha16": "49ff90668ce3607c",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 10,
+   "account": "aji_bbangzip",
+   "post": "Dg_IFJzE_jK",
+   "follow": true,
+   "comment": true,
+   "sha16": "3a1088ca9cef4958",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 11,
+   "account": "kimyun.ne",
+   "post": "Dg9x_onJAo4",
+   "follow": true,
+   "comment": true,
+   "sha16": "37d20b57ba00c190",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 12,
+   "account": "40zuem",
+   "post": "Dg-Fcg_vYGo",
+   "follow": true,
+   "comment": true,
+   "sha16": "4b3e3b7bca0c040b",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 13,
+   "account": "rabong.toon",
+   "post": "Dg-irNhpchb",
+   "follow": true,
+   "comment": true,
+   "sha16": "212182798282c6e4",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 14,
+   "account": "song_isfj",
+   "post": "Dg9itljlCaL",
+   "follow": true,
+   "comment": true,
+   "sha16": "e12127b9abecfe33",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 15,
+   "account": "cong_ddoong",
+   "post": "Dg9awFJxPCy",
+   "follow": true,
+   "comment": true,
+   "sha16": "c12c2bd90d4ba95d",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 16,
+   "account": "tickle.munzi",
+   "post": "DhGFq8KnwyZ",
+   "follow": true,
+   "comment": true,
+   "sha16": "7aace3a2b0327472",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 17,
+   "account": "adult.ready",
+   "post": "DhHUVquDbOI",
+   "follow": false,
+   "comment": false,
+   "reason": "실행 직전 캡션 끝에서 '댓글 남기면 DM' 유도 확인 → 규칙상 제외(팔로우·댓글 모두 안 함)"
+  },
+  {
+   "n": 18,
+   "account": "postgooday",
+   "post": "DhHeeR_uFyl",
+   "follow": true,
+   "comment": true,
+   "sha16": "286924093c91ad48",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 19,
+   "account": "eco_breeze_pocket",
+   "post": "DhF2c69jmwQ",
+   "follow": true,
+   "comment": true,
+   "sha16": "6de831231329386a",
+   "sha_match": true,
+   "posted_visible": true
+  },
+  {
+   "n": 20,
+   "account": "jiyoung.newrich",
+   "post": "DhHPVlWPvQw",
+   "follow": false,
+   "comment": false,
+   "reason": "실행 직전 캡션 끝에서 '댓글 남기면 DM' 유도 확인 → 규칙상 제외(팔로우·댓글 모두 안 함)"
+  }
+ ],
+ "summary": {
+  "follows": 18,
+  "comments": 18,
+  "skipped": 2,
+  "warnings": 0
+ },
+ "note": "19번 문구는 실행 직전 '오늘 미리보기'→'1월 간소화'로 고침(미리보기 12/18 종료). 후보 고를 때 캡션 앞부분만 읽어 DM 미끼 2건을 놓침 — 다음부터 캡션 전체에서 DM·'남겨주시면' 검사."
+}
