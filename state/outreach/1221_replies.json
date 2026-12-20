@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-21",
+ "requested_by": "user 06:02 '인스타로 직접 답글달아 지금 안달린거 다'",
+ "items": [
+  {
+   "to": "rabong.toon",
+   "post": "Dg-irNhpchb",
+   "text": "맞아요, 다 같이 살아남아요! 캐나다에서도 화이팅이에요 🔥",
+   "sha16": "0074a5fb692e7908",
+   "status": "posted_reply",
+   "verified": true
+  },
+  {
+   "to": "ban.jinsim",
+   "post": "DhAm231pYGm",
+   "text": "슬프지만 다음 달 월급날까지 같이 버텨 봐요 😂",
+   "sha16": "50bf2879ba63ac5b",
+   "status": "posted_reply",
+   "verified": true
+  },
+  {
+   "to": "kimyun.ne",
+   "post": "Dg9x_onJAo4",
+   "text": "다음 소비습관 편도 기대할게요 ☺️",
+   "sha16": "bfd163c8342c46db",
+   "status": "posted_reply",
+   "verified": true
+  },
+  {
+   "to": "tickle.munzi",
+   "post": "DhGFq8KnwyZ",
+   "text": "선저축 먼저 묶어 두면 진짜 편하죠! 2화도 기다릴게요 🙌",
+   "sha16": "000c9318c77fbe98",
+   "status": "posted_reply",
+   "verified": true
+  },
+  {
+   "to": "9to6.toon",
+   "post": "DhCzqJ3CZRZ",
+   "text": "정대리 10분이나 버텼다니 대단해요 ㅋㅋ 회의록 편 기다릴게요!",
+   "sha16": "ca88adbdf78e3e35",
+   "status": "posted_reply",
+   "verified": true,
+   "note": "첫 입력 오타(버텑)를 SHA 검사가 잡아 지우고 재입력"
+  },
+  {
+   "to": "fori_fall",
+   "post": "DhC8xqlk5Us",
+   "text": "인사로 시작하는 하루 응원해요! 포리 화이팅 🐾",
+   "sha16": "b1de29cf3f268660",
+   "status": "posted_reply",
+   "verified": true
+  },
+  {
+   "to": "appa.to.work",
+   "post": "DhE07FXI0mH",
+   "text": "중간만 가기가 제일 어렵죠 ㅋㅋ 오늘도 무사히요!",
+   "sha16": "f79d2648b1bf3ca7",
+   "status": "posted_reply",
+   "verified": true
+  },
+  {
+   "to": "onnee.home",
+   "post": "DhAi7jTOBTI",
+   "text": "들어오자마자 나가게 해 두는 거 좋네요! 저도 월급날 아침에 먼저 옮겨 두는 걸로 해 볼게요 🙌",
+   "sha16": "1d5acea7960c5f90",
+   "status": "posted_reply",
+   "verified": true
+  },
+  {
+   "to": "gonggamintoon",
+   "post": "DgeA3W-J519",
+   "text": "이미 결제 완료라니 ㅋㅋ 김대리 지갑 무사하길 같이 응원할게요! 선생님 편 기다릴게요 🫠",
+   "sha16": "ed11f0c5c50c4744",
+   "status": "posted_reply",
+   "verified": true
+  },
+  {
+   "to": "dachae_office",
+   "post": "Dg4qJFdE-EC",
+   "text": "후배가 구해 주는 전개면 좋겠어요 ㅋㅋ 다음 화 기다릴게요!",
+   "sha16": "2a988846ea797709",
+   "status": "posted_reply",
+   "verified": true
+  },
+  {
+   "to": "ddo_grut",
+   "post": "DhAwHDztLgU",
+   "text": "아픈 날 버틴 건 연차로 쳐 줘야 해요 🥺 감기는 이제 다 나으셨길 바라요",
+   "sha16": "6b3f038d263e2d93",
+   "status": "posted_reply",
+   "verified": true
+  },
+  {
+   "to": "9to6.toon",
+   "post": "DhIJi19qAp4",
+   "text": "3번 간식 서랍 부자 최고죠! 당 충전하면 실수도 웃으면서 고칠 수 있어요 ㅋㅋ",
+   "sha16": "9f16c58f9b70e360",
+   "status": "posted_reply_not_rendered",
+   "verified": false,
+   "note": "게시 클릭 후 댓글 수 3→4, 웹에서는 답글이 안 보임(재게시 안 함). 폰에서 확인 필요"
+  }
+ ],
+ "unresolved": [
+  {
+   "to": "hamgan_t",
+   "text_seen": "3번 동지 ㅋㅋㅋ 그래도 고르면 칼퇴죠! 최고의 복지 인정합니다 🐹",
+   "note": "웹 알림·G022·G023에서 못 찾음. G023 댓글 수 1이지만 웹엔 '아직 댓글이 없습니다'로 표시"
+  }
+ ]
+}
