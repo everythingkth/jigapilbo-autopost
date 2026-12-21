@@ -1,30 +1,48 @@
 {
- "collected_at": "2026-12-21T09:08+09:00",
+ "collected_at": "2026-12-21T15:16+09:00",
  "account": {
   "username": "kkaeal.toon",
   "followers_count": 99,
   "follows_count": 215,
-  "media_count": 118,
+  "media_count": 119,
   "id": "30030839523173068"
  },
  "media": [
+  {
+   "id": "17898841824438055",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-21T03:35:38+0000",
+   "permalink": "https://www.instagram.com/reel/DhMhn-4hJGv/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "주말에 쓴 카드값 확인한 월요일, 여러분은 얼마였어요? 댓글로 👇",
+   "reach": 127,
+   "saved": 0,
+   "shares": 0,
+   "views": 154,
+   "total_interactions": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 2457
+  },
   {
    "id": "18087129047364778",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-20T23:35:03+0000",
    "permalink": "https://www.instagram.com/reel/DhMGFLNw6k_/",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "caption_head": "여러분은 1억 몇 위 코스예요? 1위~6위 숫자로 댓글 👇",
-   "reach": 3,
-   "saved": 0,
-   "shares": 0,
-   "views": 166,
-   "total_interactions": 1,
-   "likes": 0,
+   "reach": 1496,
+   "saved": 2,
+   "shares": 1,
+   "views": 2288,
+   "total_interactions": 6,
+   "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2475
+   "ig_reels_avg_watch_time": 6374
   },
   {
    "id": "18122809744792978",
@@ -32,17 +50,17 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-20T10:32:40+0000",
    "permalink": "https://www.instagram.com/reel/DhKsiP-h1tN/",
-   "like_count": 4,
-   "comments_count": 0,
+   "like_count": 5,
+   "comments_count": 1,
    "caption_head": "평생 받을 회사 복지, 딱 하나만 고를 수 있다면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 1277,
+   "reach": 1320,
    "saved": 0,
    "shares": 1,
-   "views": 1654,
-   "total_interactions": 5,
-   "likes": 4,
-   "comments": 0,
-   "ig_reels_avg_watch_time": 6711
+   "views": 1706,
+   "total_interactions": 7,
+   "likes": 5,
+   "comments": 1,
+   "ig_reels_avg_watch_time": 7153
   },
   {
    "id": "18186459694437752",
@@ -50,17 +68,17 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-20T03:31:26+0000",
    "permalink": "https://www.instagram.com/reel/DhJ8WNwS87l/",
-   "like_count": 3,
+   "like_count": 4,
    "comments_count": 0,
    "caption_head": "연금저축 300만원 넣었는데 왜 49만 5천원이 아니라 30만원만 돌아올까요? 💸",
-   "reach": 125,
+   "reach": 128,
    "saved": 0,
    "shares": 0,
-   "views": 154,
-   "total_interactions": 3,
-   "likes": 3,
+   "views": 158,
+   "total_interactions": 4,
+   "likes": 4,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2833
+   "ig_reels_avg_watch_time": 2884
   },
   {
    "id": "18122701010092020",
@@ -68,17 +86,17 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-19T23:30:30+0000",
    "permalink": "https://www.instagram.com/reel/DhJgwbfvrck/",
-   "like_count": 4,
+   "like_count": 8,
    "comments_count": 0,
    "caption_head": "12월 31일에 다니는 회사에서 연말정산해요 — 올해 이직했다면 이 6가지만 🙋",
-   "reach": 3255,
-   "saved": 23,
-   "shares": 8,
-   "views": 5843,
-   "total_interactions": 35,
-   "likes": 4,
+   "reach": 6633,
+   "saved": 68,
+   "shares": 20,
+   "views": 11346,
+   "total_interactions": 96,
+   "likes": 8,
    "comments": 0,
-   "ig_reels_avg_watch_time": 8743
+   "ig_reels_avg_watch_time": 8738
   },
   {
    "id": "18084771731401984",
@@ -89,14 +107,14 @@
    "like_count": 4,
    "comments_count": 4,
    "caption_head": "옆자리 동료, 딱 한 명만 고를 수 있다면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 125,
+   "reach": 126,
    "saved": 0,
    "shares": 0,
-   "views": 157,
+   "views": 160,
    "total_interactions": 8,
    "likes": 4,
    "comments": 4,
-   "ig_reels_avg_watch_time": 5545
+   "ig_reels_avg_watch_time": 5511
   },
   {
    "id": "17918764617287372",
@@ -107,14 +125,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "남은 연차, 다 쓰고 연말 맞아요? '다 써요' / '못 써요' 댓글로 👇",
-   "reach": 112,
+   "reach": 113,
    "saved": 0,
    "shares": 0,
-   "views": 148,
+   "views": 150,
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 1688
+   "ig_reels_avg_watch_time": 1705
   },
   {
    "id": "18122645258046903",
@@ -125,14 +143,14 @@
    "like_count": 10,
    "comments_count": 0,
    "caption_head": "12월 31일 · 1월 15일 · 1월 19일 · 2월 월급 — 첫 연말정산이면 이 날짜만 달력에 🙋",
-   "reach": 4626,
+   "reach": 4635,
    "saved": 54,
    "shares": 12,
-   "views": 7218,
+   "views": 7220,
    "total_interactions": 77,
    "likes": 10,
    "comments": 0,
-   "ig_reels_avg_watch_time": 7033
+   "ig_reels_avg_watch_time": 7035
   },
   {
    "id": "17964457428294506",
@@ -179,14 +197,14 @@
    "like_count": 6,
    "comments_count": 8,
    "caption_head": "연금저축, 여러분은 올해 얼마 넣었어요? 0원 / 100만 / 300만 이상 댓글로 👇",
-   "reach": 4688,
+   "reach": 4689,
    "saved": 17,
    "shares": 3,
-   "views": 6372,
+   "views": 6374,
    "total_interactions": 34,
    "likes": 6,
    "comments": 8,
-   "ig_reels_avg_watch_time": 13333
+   "ig_reels_avg_watch_time": 13332
   },
   {
    "id": "18378833194209670",
@@ -197,14 +215,14 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "2027년에 딱 하나만 이룰 수 있다면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 183,
+   "reach": 184,
    "saved": 1,
    "shares": 0,
-   "views": 194,
+   "views": 195,
    "total_interactions": 2,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3263
+   "ig_reels_avg_watch_time": 3247
   },
   {
    "id": "18111744029366231",
@@ -236,7 +254,7 @@
    "reach": 70645,
    "saved": 188,
    "shares": 145,
-   "views": 116340,
+   "views": 116341,
    "total_interactions": 466,
    "likes": 117,
    "comments": 0,
@@ -251,14 +269,14 @@
    "like_count": 3,
    "comments_count": 2,
    "caption_head": "연말 보너스 50만원 들어오면 제일 먼저 어디에 쓸래요? 번호 하나만 댓글로 👇",
-   "reach": 696,
+   "reach": 697,
    "saved": 3,
    "shares": 0,
-   "views": 755,
+   "views": 756,
    "total_interactions": 8,
    "likes": 3,
    "comments": 2,
-   "ig_reels_avg_watch_time": 4234
+   "ig_reels_avg_watch_time": 4232
   },
   {
    "id": "18092281283330620",
@@ -269,14 +287,14 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "월급 250만원이면 통장엔 얼마 올까요? 💸 깨알이 돈 흐름 해부 4편이에요.",
-   "reach": 160,
+   "reach": 161,
    "saved": 1,
    "shares": 0,
-   "views": 180,
+   "views": 182,
    "total_interactions": 2,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3682
+   "ig_reels_avg_watch_time": 3751
   },
   {
    "id": "18121563244824223",
@@ -305,14 +323,14 @@
    "like_count": 48,
    "comments_count": 4,
    "caption_head": "12월 31일이 지나면 올해 공제에 못 넣는 것들, 한 장으로 정리했어요 📌 (기준일 2026년 12월 11일)",
-   "reach": 23103,
-   "saved": 264,
+   "reach": 23111,
+   "saved": 268,
    "shares": 45,
-   "views": 39253,
-   "total_interactions": 369,
+   "views": 39362,
+   "total_interactions": 373,
    "likes": 48,
    "comments": 4,
-   "ig_reels_avg_watch_time": 9568
+   "ig_reels_avg_watch_time": 9584
   },
   {
    "id": "18132631966880973",
@@ -341,14 +359,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "연말 회사 행사 하나만 없앤다면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 1059,
+   "reach": 1061,
    "saved": 1,
    "shares": 1,
-   "views": 1261,
+   "views": 1263,
    "total_interactions": 4,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 5017
+   "ig_reels_avg_watch_time": 5022
   },
   {
    "id": "18124685360089796",
@@ -362,11 +380,11 @@
    "reach": 138,
    "saved": 0,
    "shares": 0,
-   "views": 159,
+   "views": 160,
    "total_interactions": 1,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3048
+   "ig_reels_avg_watch_time": 3087
   },
   {
    "id": "18129505363930058",
@@ -452,11 +470,11 @@
    "reach": 6334,
    "saved": 27,
    "shares": 1,
-   "views": 9116,
+   "views": 9119,
    "total_interactions": 41,
    "likes": 11,
    "comments": 0,
-   "ig_reels_avg_watch_time": 6186
+   "ig_reels_avg_watch_time": 6185
   },
   {
    "id": "17919099600588461",
@@ -464,15 +482,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-09T10:35:01+0000",
    "permalink": "https://www.instagram.com/reel/DguYD1UTvn1/",
-   "like_count": 2,
+   "like_count": 1,
    "comments_count": 0,
    "caption_head": "입사 2년차 깨알이, 올해 남은 연차가 딱 4일이래요. 어떻게 쓸까요?",
    "reach": 1087,
    "saved": 1,
    "shares": 2,
    "views": 1257,
-   "total_interactions": 5,
-   "likes": 2,
+   "total_interactions": 4,
+   "likes": 1,
    "comments": 0,
    "ig_reels_avg_watch_time": 5103
   },
@@ -503,7 +521,7 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "입사 2년차 깨알이, 이번 달 회식 2차 N빵만 세 번째… 🎤",
-   "reach": 191,
+   "reach": 192,
    "saved": 0,
    "shares": 0,
    "views": 218,
@@ -755,14 +773,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "내년 연봉 협상, 하나만 고를 수 있다면?",
-   "reach": 122,
+   "reach": 123,
    "saved": 0,
    "shares": 0,
-   "views": 149,
+   "views": 150,
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2926
+   "ig_reels_avg_watch_time": 2945
   },
   {
    "id": "18321052204303110",
@@ -791,14 +809,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "12월 월급날, 깨알이 통장에 남은 돈 30만원.",
-   "reach": 252,
+   "reach": 253,
    "saved": 2,
    "shares": 0,
-   "views": 312,
+   "views": 313,
    "total_interactions": 4,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2938
+   "ig_reels_avg_watch_time": 2927
   },
   {
    "id": "18138135244785164",
@@ -809,14 +827,14 @@
    "like_count": 3,
    "comments_count": 0,
    "caption_head": "12월인데 깨알이 연금저축 통장은 아직 0원 🥲",
-   "reach": 113,
+   "reach": 114,
    "saved": 0,
    "shares": 0,
-   "views": 120,
+   "views": 121,
    "total_interactions": 3,
    "likes": 3,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2588
+   "ig_reels_avg_watch_time": 2615
   },
   {
    "id": "18130007758902035",
@@ -827,14 +845,14 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "🔁 성과급 기다리는 동기한테 보내서 물어보세요.",
-   "reach": 118,
+   "reach": 119,
    "saved": 0,
    "shares": 0,
-   "views": 131,
+   "views": 132,
    "total_interactions": 1,
    "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2214
+   "ig_reels_avg_watch_time": 2201
   },
   {
    "id": "18107814011562405",
@@ -889,24 +907,6 @@
    "likes": 2,
    "comments": 0,
    "ig_reels_avg_watch_time": 3055
-  },
-  {
-   "id": "17889694893690532",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-26T10:41:25+0000",
-   "permalink": "https://www.instagram.com/reel/DgM6dMRgAPR/",
-   "like_count": 4,
-   "comments_count": 2,
-   "caption_head": "🔁 자취방 구하는 친구한테 보내서 물어보세요.",
-   "reach": 107,
-   "saved": 0,
-   "shares": 0,
-   "views": 129,
-   "total_interactions": 6,
-   "likes": 4,
-   "comments": 2,
-   "ig_reels_avg_watch_time": 5268
   }
  ]
 }
