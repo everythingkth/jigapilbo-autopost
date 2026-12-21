@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-21",
+ "slot": "19:45 (목표 팔로우 20·댓글 20)",
+ "method": "#직장인툰·#재테크툰·#회사생활툰 최근 게시물(12/16~12/21)을 직접 열어 캡션 끝까지 확인, 팔로우 버튼이 '팔로우'인 계정만, 기존 아웃리치 90개 제외. 페이지 약 80회.",
+ "shortfall": {
+  "follows": "19/20",
+  "comments": "19/20",
+  "reason": "제외: 이미 팔로잉(appa.to.work·anne_officetoon·40zuem·hi_habbing·sokmal.kong·oopsfox.toon·creative_we·domado.kun·donsil_munji·si.taeng_·ssul.tokki), 프로필 링크 환급금 홍보(smallpeach_girl), 도서 홍보 캠페인(success.pattern·challenge_insight·upplan0413), 뉴스레터 홍보(zzup_saedaek), 주제 다름(nnseenn 고시원 창업), 브랜드 계정(chkpli_official). 오늘 페이지 한도(100) 안에서 20번째를 못 채움."
+ },
+ "follows": [
+  "blackdraw_1",
+  "startuptoon",
+  "haru.jango",
+  "bonggoonpd",
+  "peanut.jamjam",
+  "simsim.gwajang",
+  "today_casefile",
+  "outside.sadae",
+  "odomi.toon",
+  "catbubu_money",
+  "ho_ho_ju_ju",
+  "sogeum.toon",
+  "sebbang_2",
+  "oneline.money",
+  "stonecow.00421",
+  "ohho.story",
+  "hambori.toon",
+  "im.sheepycat",
+  "mamot_ssul"
+ ],
+ "comments": [
+  {
+   "n": 1,
+   "account": "blackdraw_1",
+   "post": "DhMFpyGI1kW",
+   "text": "남은 연차 다 쓰라는 말이 이렇게 반가울 수가 ㅋㅋ 연차 촉진 절차까지 정리해 주셔서 유익했어요",
+   "sha16": "1785ef41e39dd657"
+  },
+  {
+   "n": 2,
+   "account": "startuptoon",
+   "post": "DhKijLLn3o1",
+   "text": "스타트업 만화 연재 시작 축하드려요! 특이한 동료들 이야기 2화가 벌써 궁금해요",
+   "sha16": "12c0ee725548b3ca"
+  },
+  {
+   "n": 3,
+   "account": "haru.jango",
+   "post": "DhJ3FUUkrg3",
+   "text": "저희 팀엔 ④ 황주임 같은 분이 꼭 계세요 ㅋㅋ 다음 편 윗분들 등장 기대할게요",
+   "sha16": "256cdfd3e9c31b8a"
+  },
+  {
+   "n": 4,
+   "account": "bonggoonpd",
+   "post": "DhEm_BLTj20",
+   "text": "앉아는 자신 있었는데 8시간일 줄은 ㅋㅋ 봉군피디 첫 출근 응원해요 🐾",
+   "sha16": "96ed3a849eeb65b8"
+  },
+  {
+   "n": 5,
+   "account": "peanut.jamjam",
+   "post": "DhHYBW2jrXo",
+   "text": "올해 버텨 온 기록이 한 장에 모이니 뭉클하네요. 내년에도 응원할게요!",
+   "sha16": "c77701cf7c4c2830"
+  },
+  {
+   "n": 6,
+   "account": "simsim.gwajang",
+   "post": "DhIJ50ZsVLJ",
+   "text": "팀원 연차 5일, 과장 일정 47개라는 숫자에 웃프네요 ㅋㅋ 올해도 버티신 거 대단해요",
+   "sha16": "bec8fe074b4ee1cf"
+  },
+  {
+   "n": 7,
+   "account": "today_casefile",
+   "post": "DhFfXJUANHU",
+   "text": "남의 택배에 커터칼이라니… 제 이름으로 보낸 택배의 반전이 궁금해서 2부 기다릴게요",
+   "sha16": "f35a59f55e9e7e1a"
+  },
+  {
+   "n": 8,
+   "account": "outside.sadae",
+   "post": "DhGFWcpETjB",
+   "text": "전화 끊고 깊은 한숨 한 번, 완전 제 얘기예요 ㅋㅋ 친절 모드 ON 너무 공감돼요",
+   "sha16": "22f00bfdba7eeca3"
+  },
+  {
+   "n": 9,
+   "account": "odomi.toon",
+   "post": "DhFNNY4HxHS",
+   "text": "급여만 보다가 내 시간도 챙기기로 한 결정 멋져요! 저는 아직 급여 쪽이지만 워라밸도 점점 중요해지네요",
+   "sha16": "e18f5e45485a6527"
+  },
+  {
+   "n": 10,
+   "account": "catbubu_money",
+   "post": "DhK3IVxkgqc",
+   "text": "하락장에 무리해서 늘리기보다 비상금부터 챙기라는 말이 제일 와닿아요. 차분한 정리 감사해요",
+   "sha16": "c8042d8e2bc625e7"
+  },
+  {
+   "n": 11,
+   "account": "ho_ho_ju_ju",
+   "post": "DhFwi_sGZOI",
+   "text": "카드 결제일을 14일로 맞추는 팁은 처음 알았어요! 연말에 숨은 돈 점검 꼭 해볼게요",
+   "sha16": "712bd50968b78d66"
+  },
+  {
+   "n": 12,
+   "account": "sogeum.toon",
+   "post": "DhEhaXrE7ID",
+   "text": "5%는 상한선일 뿐 무조건 올려 줘야 하는 건 아니라는 부분 꼭 기억할게요. 관리비 편도 궁금해요",
+   "sha16": "4cfb4c537d33beb1"
+  },
+  {
+   "n": 13,
+   "account": "sebbang_2",
+   "post": "DhCO4RFkqYs",
+   "text": "전세라 받을 게 없다고 생각했는데 원리금 40% 소득공제는 놓치기 쉬운 부분이네요 ㅎㅎ 도련님 말투 너무 웃겨요",
+   "sha16": "1b12357004009d62"
+  },
+  {
+   "n": 14,
+   "account": "oneline.money",
+   "post": "DhETz-nyyv7",
+   "text": "같은 1억도 나이대마다 의미가 다르다는 말이 인상적이에요. 저는 아직 갈 길이 멀어 보이네요 ㅎㅎ",
+   "sha16": "82d66165848948ad"
+  },
+  {
+   "n": 15,
+   "account": "stonecow.00421",
+   "post": "DhFWKHFk44T",
+   "text": "갓생이 뭔지 저도 매일 고민 중이에요 ㅋㅋ 출퇴근만 해도 갓생 아닐까요?",
+   "sha16": "1e30996c62c95ffb"
+  },
+  {
+   "n": 16,
+   "account": "ohho.story",
+   "post": "DhE4qQ8GOJb",
+   "text": "직접 따낸 실적인데 성과급 300만 원을 달라니 화나네요 😡 2화 반격 기다릴게요!",
+   "sha16": "0bf05cddfda074da"
+  },
+  {
+   "n": 17,
+   "account": "hambori.toon",
+   "post": "DhCv0kUSKTp",
+   "text": "내 연차인데 왜 눈치를 봐야 하는지… 남은 4개가 사라진 결말이 너무 현실적이라 속상해요 🥲",
+   "sha16": "a332deff5dbe715b"
+  },
+  {
+   "n": 18,
+   "account": "im.sheepycat",
+   "post": "DhAmcVQn4Jj",
+   "text": "저런 사수가 추구미라는 거 완전 공감해요! 일 처리 깔끔한 사람 보면 저도 닮고 싶더라고요",
+   "sha16": "7670920b197eca3f"
+  },
+  {
+   "n": 19,
+   "account": "mamot_ssul",
+   "post": "DhAW6B_E7Xd",
+   "text": "수정 47회 vs 표지 1회 ㅋㅋ 파일 정보로 밝혀지는 전개 너무 시원했어요!",
+   "sha16": "7cb2fcfcd9c10433"
+  }
+ ],
+ "notes": {
+  "sogeum.toon": "캡션 끝에 '사연은 DM으로' 모집 문구(키워드 DM 미끼 아님)",
+  "ho_ho_ju_ju": "카드 비교 사이트 이름 언급(광고 표시 없음)"
+ }
+}

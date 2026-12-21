@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-22",
+ "approved": "사장님 12/22 07:10 ㅇㅋ",
+ "executed": "07:12~07:35 KST, 약 70초 간격",
+ "follows_done": 19,
+ "comments_done": 19,
+ "warnings": "없음",
+ "items": [
+  {
+   "n": 1,
+   "account": "blackdraw_1",
+   "post": "DhMFpyGI1kW",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "1785ef41e39dd657",
+   "comment_posted": true
+  },
+  {
+   "n": 2,
+   "account": "startuptoon",
+   "post": "DhKijLLn3o1",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "12c0ee725548b3ca",
+   "comment_posted": true
+  },
+  {
+   "n": 3,
+   "account": "haru.jango",
+   "post": "DhJ3FUUkrg3",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "256cdfd3e9c31b8a",
+   "comment_posted": true
+  },
+  {
+   "n": 4,
+   "account": "bonggoonpd",
+   "post": "DhEm_BLTj20",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "96ed3a849eeb65b8",
+   "comment_posted": true
+  },
+  {
+   "n": 5,
+   "account": "peanut.jamjam",
+   "post": "DhHYBW2jrXo",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "c77701cf7c4c2830",
+   "comment_posted": true
+  },
+  {
+   "n": 6,
+   "account": "simsim.gwajang",
+   "post": "DhIJ50ZsVLJ",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "bec8fe074b4ee1cf",
+   "comment_posted": true
+  },
+  {
+   "n": 7,
+   "account": "today_casefile",
+   "post": "DhFfXJUANHU",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "f35a59f55e9e7e1a",
+   "comment_posted": true
+  },
+  {
+   "n": 8,
+   "account": "outside.sadae",
+   "post": "DhGFWcpETjB",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "22f00bfdba7eeca3",
+   "comment_posted": true
+  },
+  {
+   "n": 9,
+   "account": "odomi.toon",
+   "post": "DhFNNY4HxHS",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "e18f5e45485a6527",
+   "comment_posted": true
+  },
+  {
+   "n": 10,
+   "account": "catbubu_money",
+   "post": "DhK3IVxkgqc",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "c8042d8e2bc625e7",
+   "comment_posted": true
+  },
+  {
+   "n": 11,
+   "account": "ho_ho_ju_ju",
+   "post": "DhFwi_sGZOI",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "712bd50968b78d66",
+   "comment_posted": true
+  },
+  {
+   "n": 12,
+   "account": "sogeum.toon",
+   "post": "DhEhaXrE7ID",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "4cfb4c537d33beb1",
+   "comment_posted": true
+  },
+  {
+   "n": 13,
+   "account": "sebbang_2",
+   "post": "DhCO4RFkqYs",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "1b12357004009d62",
+   "comment_posted": true
+  },
+  {
+   "n": 14,
+   "account": "oneline.money",
+   "post": "DhETz-nyyv7",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "82d66165848948ad",
+   "comment_posted": true
+  },
+  {
+   "n": 15,
+   "account": "stonecow.00421",
+   "post": "DhFWKHFk44T",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "1e30996c62c95ffb",
+   "comment_posted": true
+  },
+  {
+   "n": 16,
+   "account": "ohho.story",
+   "post": "DhE4qQ8GOJb",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "0bf05cddfda074da",
+   "comment_posted": true
+  },
+  {
+   "n": 17,
+   "account": "hambori.toon",
+   "post": "DhCv0kUSKTp",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "a332deff5dbe715b",
+   "comment_posted": true
+  },
+  {
+   "n": 18,
+   "account": "im.sheepycat",
+   "post": "DhAmcVQn4Jj",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "7670920b197eca3f",
+   "comment_posted": true
+  },
+  {
+   "n": 19,
+   "account": "mamot_ssul",
+   "post": "DhAW6B_E7Xd",
+   "follow": "팔로잉 확인",
+   "comment_sha16": "7cb2fcfcd9c10433",
+   "comment_posted": true
+  }
+ ]
+}
