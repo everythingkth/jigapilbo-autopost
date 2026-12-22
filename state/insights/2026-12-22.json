@@ -1,8 +1,8 @@
 {
- "collected_at": "2026-12-22T09:08+09:00",
+ "collected_at": "2026-12-22T09:59+09:00",
  "account": {
   "username": "kkaeal.toon",
-  "followers_count": 103,
+  "followers_count": 105,
   "follows_count": 234,
   "media_count": 121,
   "id": "30030839523173068"
@@ -14,17 +14,17 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-21T23:39:01+0000",
    "permalink": "https://www.instagram.com/reel/DhOrUD6qcOe/",
-   "like_count": 1,
+   "like_count": 2,
    "comments_count": 0,
    "caption_head": "입사 1~3년차, 학자금 대출 갚는 중이라면 이것만 보면 돼요 👇",
-   "reach": 2,
+   "reach": 110,
    "saved": 0,
    "shares": 0,
-   "views": 107,
-   "total_interactions": 1,
-   "likes": 1,
+   "views": 131,
+   "total_interactions": 2,
+   "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2316
+   "ig_reels_avg_watch_time": 2715
   },
   {
    "id": "18125396317998050",
@@ -32,17 +32,17 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-21T10:37:06+0000",
    "permalink": "https://www.instagram.com/reel/DhNR2I8B91k/",
-   "like_count": 1,
-   "comments_count": 1,
+   "like_count": 2,
+   "comments_count": 2,
    "caption_head": "회사에서 평생 딱 하나만 없앨 수 있다면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 133,
+   "reach": 134,
    "saved": 0,
    "shares": 0,
-   "views": 151,
-   "total_interactions": 2,
-   "likes": 1,
-   "comments": 1,
-   "ig_reels_avg_watch_time": 5410
+   "views": 152,
+   "total_interactions": 4,
+   "likes": 2,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 5747
   },
   {
    "id": "17898841824438055",
@@ -50,17 +50,17 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-21T03:35:38+0000",
    "permalink": "https://www.instagram.com/reel/DhMhn-4hJGv/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_head": "주말에 쓴 카드값 확인한 월요일, 여러분은 얼마였어요? 댓글로 👇",
-   "reach": 134,
+   "reach": 135,
    "saved": 0,
    "shares": 0,
-   "views": 158,
-   "total_interactions": 0,
-   "likes": 0,
+   "views": 159,
+   "total_interactions": 1,
+   "likes": 1,
    "comments": 0,
-   "ig_reels_avg_watch_time": 2412
+   "ig_reels_avg_watch_time": 2397
   },
   {
    "id": "18087129047364778",
@@ -69,16 +69,16 @@
    "timestamp": "2026-12-20T23:35:03+0000",
    "permalink": "https://www.instagram.com/reel/DhMGFLNw6k_/",
    "like_count": 8,
-   "comments_count": 1,
+   "comments_count": 2,
    "caption_head": "여러분은 1억 몇 위 코스예요? 1위~6위 숫자로 댓글 👇",
-   "reach": 10123,
+   "reach": 10580,
    "saved": 21,
    "shares": 4,
-   "views": 17589,
-   "total_interactions": 36,
+   "views": 18093,
+   "total_interactions": 37,
    "likes": 8,
-   "comments": 1,
-   "ig_reels_avg_watch_time": 8824
+   "comments": 2,
+   "ig_reels_avg_watch_time": 8804
   },
   {
    "id": "18122809744792978",
@@ -87,16 +87,16 @@
    "timestamp": "2026-12-20T10:32:40+0000",
    "permalink": "https://www.instagram.com/reel/DhKsiP-h1tN/",
    "like_count": 5,
-   "comments_count": 1,
+   "comments_count": 2,
    "caption_head": "평생 받을 회사 복지, 딱 하나만 고를 수 있다면 몇 번? 번호 하나만 댓글로 👇",
    "reach": 1725,
    "saved": 0,
    "shares": 1,
    "views": 2234,
-   "total_interactions": 7,
+   "total_interactions": 8,
    "likes": 5,
-   "comments": 1,
-   "ig_reels_avg_watch_time": 7440
+   "comments": 2,
+   "ig_reels_avg_watch_time": 7476
   },
   {
    "id": "18186459694437752",
@@ -125,14 +125,14 @@
    "like_count": 8,
    "comments_count": 0,
    "caption_head": "12월 31일에 다니는 회사에서 연말정산해요 — 올해 이직했다면 이 6가지만 🙋",
-   "reach": 6703,
+   "reach": 6704,
    "saved": 68,
    "shares": 20,
    "views": 11459,
    "total_interactions": 96,
    "likes": 8,
    "comments": 0,
-   "ig_reels_avg_watch_time": 8730
+   "ig_reels_avg_watch_time": 8729
   },
   {
    "id": "18084771731401984",
@@ -150,7 +150,7 @@
    "total_interactions": 8,
    "likes": 4,
    "comments": 4,
-   "ig_reels_avg_watch_time": 5490
+   "ig_reels_avg_watch_time": 5688
   },
   {
    "id": "17918764617287372",
@@ -290,7 +290,7 @@
    "reach": 70645,
    "saved": 188,
    "shares": 145,
-   "views": 116360,
+   "views": 116361,
    "total_interactions": 465,
    "likes": 117,
    "comments": 0,
@@ -312,7 +312,7 @@
    "total_interactions": 8,
    "likes": 3,
    "comments": 2,
-   "ig_reels_avg_watch_time": 4232
+   "ig_reels_avg_watch_time": 4226
   },
   {
    "id": "18092281283330620",
@@ -362,11 +362,11 @@
    "reach": 23273,
    "saved": 278,
    "shares": 45,
-   "views": 39652,
+   "views": 39655,
    "total_interactions": 383,
    "likes": 48,
    "comments": 4,
-   "ig_reels_avg_watch_time": 9586
+   "ig_reels_avg_watch_time": 9585
   },
   {
    "id": "18132631966880973",
