@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "band_rule": "비슷한 규모 = 경제·재테크·생활돈 계정 중 팔로워가 우리 단계의 비교 구간에 드는 곳. 우리 팔로워 100 미만: 1~5,000 / 100~1,000: 100~1만 / 1,000~1만: 1,000~5만 / 1만 이상: 우리의 0.3~3배. 우리 팔로워가 구간을 넘으면 다음 날 목록을 다시 짠다. 2주 넘게 릴스가 없거나 구간을 벗어난 계정은 새 계정으로 바꿔 항상 30개 유지.",
- "our_followers": 98,
+ "our_followers": 112,
  "accounts": [
   [
    "salary.recipe",
@@ -125,256 +125,6 @@
   ]
  ],
  "tiers": {
-  "similar_1_5000": [
-   [
-    "donbongee_",
-    3742
-   ],
-   [
-    "dotori_economics",
-    2291
-   ],
-   [
-    "ppullyum",
-    3246
-   ],
-   [
-    "don.nyong2",
-    1391
-   ],
-   [
-    "gamjya.money",
-    624
-   ],
-   [
-    "dontgry",
-    146
-   ],
-   [
-    "hanpuni.toon",
-    44
-   ],
-   [
-    "danhonyang_toon",
-    30
-   ],
-   [
-    "salary.recipe",
-    424
-   ],
-   [
-    "moneychefkr",
-    1698
-   ],
-   [
-    "good_mons",
-    1127
-   ],
-   [
-    "money_siba",
-    58
-   ],
-   [
-    "donmama_money",
-    134
-   ],
-   [
-    "altton_egg",
-    595
-   ],
-   [
-    "manwon_lab",
-    4106
-   ],
-   [
-    "ddoyaki.money",
-    1668
-   ],
-   [
-    "machanceo",
-    1757
-   ],
-   [
-    "lifeup_____",
-    890
-   ],
-   [
-    "shwan_tip",
-    2440
-   ],
-   [
-    "doit_jaemu",
-    471
-   ],
-   [
-    "1000_berry",
-    646
-   ],
-   [
-    "my.checkmoney",
-    16
-   ],
-   [
-    "san_dokki",
-    1
-   ],
-   [
-    "ding.e.o",
-    202
-   ],
-   [
-    "gonggamintoon",
-    1227
-   ],
-   [
-    "ssuggi._",
-    3236
-   ],
-   [
-    "nozip_toon",
-    1022
-   ],
-   [
-    "kimbujang_leedaeli",
-    1549
-   ],
-   [
-    "today_somopoom",
-    101
-   ],
-   [
-    "hanmadi.toon",
-    1157
-   ],
-   [
-    "a_kong.toon",
-    477
-   ],
-   [
-    "byabya.here",
-    648
-   ],
-   [
-    "survice_dev",
-    58
-   ],
-   [
-    "money.lap.log",
-    2050
-   ],
-   [
-    "richmozzi_2026",
-    834
-   ],
-   [
-    "tori_moneytree",
-    293
-   ],
-   [
-    "bugged_bird",
-    641
-   ],
-   [
-    "clover._.10000",
-    53
-   ],
-   [
-    "nyangt_44",
-    744
-   ],
-   [
-    "dink_money_toon",
-    495
-   ],
-   [
-    "n_jabi_",
-    391
-   ],
-   [
-    "so_what_toon",
-    1886
-   ],
-   [
-    "why.jeoreolkka",
-    638
-   ],
-   [
-    "gaedaeri_ant",
-    2190
-   ],
-   [
-    "kangmuji_toon",
-    711
-   ],
-   [
-    "dabu_toon",
-    855
-   ],
-   [
-    "mojji_log",
-    53
-   ],
-   [
-    "ollina_log",
-    174
-   ],
-   [
-    "bineel.saving",
-    42
-   ],
-   [
-    "bangjeoni.zip",
-    1298
-   ],
-   [
-    "jugomy_",
-    966
-   ],
-   [
-    "cream.economy",
-    413
-   ],
-   [
-    "domado.kun",
-    4605
-   ],
-   [
-    "ly_tax",
-    1513
-   ],
-   [
-    "moru_diary_",
-    822
-   ],
-   [
-    "sailog.kr",
-    1860
-   ],
-   [
-    "kang_teamjang11",
-    779
-   ],
-   [
-    "quit.is.tomorrow",
-    110
-   ],
-   [
-    "oopsfox.toon",
-    795
-   ],
-   [
-    "chi.up_",
-    1074
-   ],
-   [
-    "sudal.worklog",
-    1078
-   ],
-   [
-    "9to6.toon",
-    37
-   ]
-  ],
   "mid_10k_100k": [
    [
     "money_hamzzi",
@@ -413,10 +163,6 @@
     47000
    ],
    [
-    "rora_drawing",
-    46000
-   ],
-   [
     "bab.toon",
     39000
    ],
@@ -425,20 +171,32 @@
     38000
    ],
    [
-    "pocket_true",
-    28000
+    "moeumi_log",
+    68000
    ],
    [
-    "anne_officetoon",
-    24000
+    "ku_bbang",
+    55000
    ],
    [
-    "danbaek.toon",
-    21000
+    "chris2yday__",
+    47000
    ],
    [
-    "go_ming_mi",
-    20000
+    "dailydae2l",
+    68000
+   ],
+   [
+    "money_life_bal",
+    27000
+   ],
+   [
+    "smallogu",
+    16000
+   ],
+   [
+    "oneline.money",
+    34000
    ]
   ],
   "mega_100k_plus": [
@@ -456,15 +214,11 @@
    ],
    [
     "newneek.official",
-    254000
+    253000
    ],
    [
     "yuly__oo",
     242000
-   ],
-   [
-    "punj_toon",
-    204000
    ],
    [
     "wedg_bubu",
@@ -475,16 +229,8 @@
     141000
    ],
    [
-    "i_iary2",
-    133000
-   ],
-   [
     "countryside.mouse",
     130000
-   ],
-   [
-    "kim.chiik",
-    124000
    ],
    [
     "offthe_0931",
@@ -496,19 +242,23 @@
    ],
    [
     "_hey.oon",
-    111000
+    110000
    ],
    [
     "irum_log",
-    110000
-   ],
-   [
-    "walllllggggga",
-    110000
+    112000
    ],
    [
     "next_step_yong",
     110000
+   ],
+   [
+    "jiin_unni",
+    102000
+   ],
+   [
+    "enfp_angyeong",
+    108000
    ]
   ],
   "excluded": {
@@ -544,42 +294,211 @@
    "gooooseok": "릴스 2025 이후 없음(12/8 교체)",
    "cheongjeul": "최근 릴스가 광고·수능·여행 위주로 방향 안 맞음(12/8 교체)"
   },
-  "note": "12/20: 비교군 95/100 유지. 교체 후보(2주 넘게 릴스 없음·비공개): tori_moneytree·bangjeoni.zip·a_kong.toon·pocket_true·danbaek.toon·money_siba + 12/19의 nozip_toon·anne_officetoon. 다음 회차에 backup·신규로 교체.",
-  "backup": [
+  "note": "12/23: 우리 팔로워 112 → 비교 구간 100~1만으로 변경(100 미만은 under_100으로 옮김). 2주 넘게 릴스 없음·비공개·탭 비어 있음 계정 제외.",
+  "backup": [],
+  "under_100": [
    [
-    "jiin_unni",
-    102000
+    "hanpuni.toon",
+    44
    ],
    [
-    "enfp_angyeong",
-    108000
+    "danhonyang_toon",
+    30
    ],
    [
-    "moeumi_log",
-    65000
+    "money_siba",
+    58
    ],
    [
-    "ku_bbang",
-    54000
+    "my.checkmoney",
+    16
    ],
    [
-    "chris2yday__",
-    47000
+    "san_dokki",
+    1
    ],
    [
-    "dailydae2l",
-    68000
+    "survice_dev",
+    58
    ],
    [
-    "money_life_bal",
-    27000
+    "clover._.10000",
+    53
    ],
    [
-    "smallogu",
-    16000
+    "mojji_log",
+    53
+   ],
+   [
+    "bineel.saving",
+    42
+   ],
+   [
+    "9to6.toon",
+    37
    ]
   ],
-  "out_of_band_5k_10k": [
+  "similar_100_10k": [
+   [
+    "donbongee_",
+    3742
+   ],
+   [
+    "dotori_economics",
+    2291
+   ],
+   [
+    "ppullyum",
+    3246
+   ],
+   [
+    "don.nyong2",
+    1391
+   ],
+   [
+    "dontgry",
+    146
+   ],
+   [
+    "moneychefkr",
+    1699
+   ],
+   [
+    "good_mons",
+    1125
+   ],
+   [
+    "donmama_money",
+    134
+   ],
+   [
+    "altton_egg",
+    595
+   ],
+   [
+    "manwon_lab",
+    4106
+   ],
+   [
+    "ddoyaki.money",
+    1696
+   ],
+   [
+    "machanceo",
+    1745
+   ],
+   [
+    "shwan_tip",
+    2440
+   ],
+   [
+    "doit_jaemu",
+    471
+   ],
+   [
+    "gonggamintoon",
+    1227
+   ],
+   [
+    "ssuggi._",
+    3236
+   ],
+   [
+    "kimbujang_leedaeli",
+    1549
+   ],
+   [
+    "today_somopoom",
+    352
+   ],
+   [
+    "hanmadi.toon",
+    1157
+   ],
+   [
+    "money.lap.log",
+    2050
+   ],
+   [
+    "richmozzi_2026",
+    834
+   ],
+   [
+    "nyangt_44",
+    744
+   ],
+   [
+    "dink_money_toon",
+    528
+   ],
+   [
+    "n_jabi_",
+    391
+   ],
+   [
+    "so_what_toon",
+    1886
+   ],
+   [
+    "why.jeoreolkka",
+    687
+   ],
+   [
+    "gaedaeri_ant",
+    2190
+   ],
+   [
+    "kangmuji_toon",
+    742
+   ],
+   [
+    "dabu_toon",
+    855
+   ],
+   [
+    "ollina_log",
+    174
+   ],
+   [
+    "cream.economy",
+    413
+   ],
+   [
+    "domado.kun",
+    4605
+   ],
+   [
+    "ly_tax",
+    1513
+   ],
+   [
+    "moru_diary_",
+    822
+   ],
+   [
+    "sailog.kr",
+    1860
+   ],
+   [
+    "kang_teamjang11",
+    1052
+   ],
+   [
+    "quit.is.tomorrow",
+    110
+   ],
+   [
+    "oopsfox.toon",
+    986
+   ],
+   [
+    "chi.up_",
+    1076
+   ],
+   [
+    "sudal.worklog",
+    1079
+   ],
    [
     "karma.toon",
     8251
@@ -598,7 +517,7 @@
    ],
    [
     "jules_pados",
-    6234
+    7815
    ],
    [
     "40mister40",
@@ -615,6 +534,22 @@
    [
     "chammat.toon",
     6692
+   ],
+   [
+    "haru.jango",
+    1042
+   ],
+   [
+    "sogeum.toon",
+    7459
+   ],
+   [
+    "peanut.jamjam",
+    9844
+   ],
+   [
+    "econ.hanjang",
+    232
    ]
   ]
  },
