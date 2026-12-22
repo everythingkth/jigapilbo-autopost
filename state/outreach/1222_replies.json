@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "to": "ban.jinsim",
+   "post": "DhNR2I8B91k",
+   "text": "역시 야근 삭제가 1순위죠 ㅋㅋ 오늘도 칼퇴 성공하시길요 🔥",
+   "sha16": "dc5b604dd188a97c",
+   "status": "posted",
+   "placement": "맨 위 댓글(@이름 붙음)"
+  },
+  {
+   "to": "k_sesooni",
+   "post": "DhKsiP-h1tN",
+   "text": "주 4일이면 월요일이 덜 무서울 것 같아요 ㅋㅋ 또 들러 주셔서 고마워요 🙌",
+   "sha16": "a563906f12006229",
+   "status": "posted",
+   "placement": "맨 위 댓글(@이름 붙음)"
+  },
+  {
+   "to": "review_gwang",
+   "post": "DhMGFLNw6k_",
+   "text": "맞아요, 월 50만원 차이로 2년 9개월이 줄어요! 자동이체 목표 세울 때 도움 됐다니 뿌듯하네요 💪",
+   "sha16": "df55d5bd005bcb61",
+   "status": "posted",
+   "placement": null
+  }
+ ],
+ "skipped": [
+  {
+   "from": "ban.jinsim",
+   "why": "'같이 파이팅해요' 마무리 인사"
+  }
+ ]
+}
