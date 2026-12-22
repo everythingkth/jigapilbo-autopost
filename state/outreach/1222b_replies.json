@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-22",
+ "time": "22:43~22:58",
+ "method": "댓글 고유 주소(/p/코드/c/번호/)",
+ "items": [
+  {
+   "to": "haru.jango",
+   "where": "DhPG8mBBDi3/c/17985331506139183",
+   "text": "맞아요, '쏜다' 뒤에 오는 1/N이 제일 무섭죠 ㅋㅋ 회사 지원 회식이 최고예요! 🙌",
+   "sha16": "8860980d26b6fac1",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "haru.jango",
+   "where": "DhP3NGqBy_t/c/18429725095157246",
+   "text": "1번 칼퇴 팀장님이면 다른 건 다 용서되죠 ㅋㅋ 오늘도 칼퇴하셨길 바라요!",
+   "sha16": "164456110d73ded6",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "hallaepino",
+   "where": "DhOrUD6qcOe/c/17936863797161604",
+   "text": "생활비 대출 빠지는 것까지 꼼꼼히 봐 주셨네요! 1월에 간소화 자료에서 금액도 한 번 확인해 보세요 🙌",
+   "sha16": "2fb1178fa807b9dd",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)",
+   "note": "인스타가 스팸으로 숨긴 댓글. 숨김 상태라 다른 사람에게는 안 보일 수 있음"
+  },
+  {
+   "to": "onnee.home",
+   "where": "DhAi7jTOBTI/c/17944343028457786",
+   "text": "내 돈 쓰는 기준이 달라진다는 말 좋네요! 이번 월급날부터 꼭 해 볼게요 ❤️",
+   "sha16": "38a289044c4e5dbf",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "haru.jango",
+   "where": "DhJ3FUUkrg3/c/18090653096709211",
+   "text": "황주임 인기 1등 축하드려요 ㅋㅋ 윗분들 편도 기다릴게요 🎉",
+   "sha16": "35309bb904da603f",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  }
+ ]
+}
