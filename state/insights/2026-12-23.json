@@ -1,13 +1,31 @@
 {
- "collected_at": "2026-12-23T15:30+09:00",
+ "collected_at": "2026-12-23T23:18+09:00",
  "account": {
   "username": "kkaeal.toon",
   "followers_count": 113,
   "follows_count": 234,
-  "media_count": 125,
+  "media_count": 126,
   "id": "30030839523173068"
  },
  "media": [
+  {
+   "id": "18372825721218432",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-23T10:47:14+0000",
+   "permalink": "https://www.instagram.com/reel/DhScmOatyd1/",
+   "like_count": 1,
+   "comments_count": 0,
+   "caption_head": "회사에서 평생 쓸 초능력, 딱 하나만 고른다면 몇 번? 번호 하나만 댓글로 👇",
+   "reach": 337,
+   "saved": 1,
+   "shares": 0,
+   "views": 472,
+   "total_interactions": 2,
+   "likes": 1,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 5145
+  },
   {
    "id": "18117593276625366",
    "media_type": "VIDEO",
@@ -17,14 +35,14 @@
    "like_count": 1,
    "comments_count": 2,
    "caption_head": "마니또 선물, 여러분은 얼마까지 써 봤어요? 댓글로 👇",
-   "reach": 106,
+   "reach": 108,
    "saved": 0,
    "shares": 0,
-   "views": 126,
+   "views": 127,
    "total_interactions": 3,
    "likes": 1,
    "comments": 2,
-   "ig_reels_avg_watch_time": 2013
+   "ig_reels_avg_watch_time": 1991
   },
   {
    "id": "18109486178018007",
@@ -35,14 +53,14 @@
    "like_count": 2,
    "comments_count": 3,
    "caption_head": "입사 1~3년차, 전세대출 갚는 중이라면 12월 31일 전에 이것만 확인해요 👇",
-   "reach": 122,
+   "reach": 124,
    "saved": 0,
    "shares": 0,
-   "views": 171,
+   "views": 178,
    "total_interactions": 5,
    "likes": 2,
    "comments": 3,
-   "ig_reels_avg_watch_time": 5067
+   "ig_reels_avg_watch_time": 5051
   },
   {
    "id": "17894727765620531",
@@ -143,14 +161,14 @@
    "like_count": 15,
    "comments_count": 2,
    "caption_head": "여러분은 1억 몇 위 코스예요? 1위~6위 숫자로 댓글 👇",
-   "reach": 15749,
+   "reach": 15803,
    "saved": 29,
    "shares": 19,
-   "views": 26546,
+   "views": 26636,
    "total_interactions": 67,
    "likes": 15,
    "comments": 2,
-   "ig_reels_avg_watch_time": 8832
+   "ig_reels_avg_watch_time": 8830
   },
   {
    "id": "18122809744792978",
@@ -179,14 +197,14 @@
    "like_count": 6,
    "comments_count": 0,
    "caption_head": "연금저축 300만원 넣었는데 왜 49만 5천원이 아니라 30만원만 돌아올까요? 💸",
-   "reach": 133,
+   "reach": 135,
    "saved": 0,
    "shares": 0,
-   "views": 170,
+   "views": 173,
    "total_interactions": 6,
    "likes": 6,
    "comments": 0,
-   "ig_reels_avg_watch_time": 3135
+   "ig_reels_avg_watch_time": 3184
   },
   {
    "id": "18122701010092020",
@@ -197,10 +215,10 @@
    "like_count": 8,
    "comments_count": 0,
    "caption_head": "12월 31일에 다니는 회사에서 연말정산해요 — 올해 이직했다면 이 6가지만 🙋",
-   "reach": 6728,
+   "reach": 6732,
    "saved": 71,
    "shares": 20,
-   "views": 11498,
+   "views": 11506,
    "total_interactions": 99,
    "likes": 8,
    "comments": 0,
@@ -254,11 +272,11 @@
    "reach": 4684,
    "saved": 55,
    "shares": 12,
-   "views": 7264,
+   "views": 7266,
    "total_interactions": 78,
    "likes": 10,
    "comments": 0,
-   "ig_reels_avg_watch_time": 7054
+   "ig_reels_avg_watch_time": 7052
   },
   {
    "id": "17964457428294506",
@@ -360,10 +378,10 @@
    "comments_count": 0,
    "caption_head": "여러분은 1,000만원 몇 년 코스예요? 1년 / 2년 / 3년 댓글로 👇",
    "reach": 70658,
-   "saved": 188,
+   "saved": 189,
    "shares": 145,
-   "views": 116376,
-   "total_interactions": 465,
+   "views": 116387,
+   "total_interactions": 466,
    "likes": 117,
    "comments": 0,
    "ig_reels_avg_watch_time": 8746
@@ -431,14 +449,14 @@
    "like_count": 48,
    "comments_count": 4,
    "caption_head": "12월 31일이 지나면 올해 공제에 못 넣는 것들, 한 장으로 정리했어요 📌 (기준일 2026년 12월 11일)",
-   "reach": 23424,
+   "reach": 23458,
    "saved": 281,
    "shares": 46,
-   "views": 39940,
+   "views": 40030,
    "total_interactions": 387,
    "likes": 48,
    "comments": 4,
-   "ig_reels_avg_watch_time": 9592
+   "ig_reels_avg_watch_time": 9593
   },
   {
    "id": "18132631966880973",
@@ -539,14 +557,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "송년회 장소, 너라면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 1078,
+   "reach": 1079,
    "saved": 0,
    "shares": 0,
-   "views": 1251,
+   "views": 1252,
    "total_interactions": 2,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 5363
+   "ig_reels_avg_watch_time": 5361
   },
   {
    "id": "18045105125641303",
@@ -889,24 +907,6 @@
    "likes": 2,
    "comments": 0,
    "ig_reels_avg_watch_time": 2945
-  },
-  {
-   "id": "18321052204303110",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-12-02T03:45:52+0000",
-   "permalink": "https://www.instagram.com/reel/DgbnrAhvt6V/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_head": "엄마가 올해 알바를 하셨대요. 깨알이 연말정산에 엄마를 넣어도 될까요? 🤔",
-   "reach": 115,
-   "saved": 0,
-   "shares": 0,
-   "views": 134,
-   "total_interactions": 2,
-   "likes": 2,
-   "comments": 0,
-   "ig_reels_avg_watch_time": 2325
   }
  ]
 }
