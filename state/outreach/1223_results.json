@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-23 몫",
+ "ran": "2026-12-24 05:36~05:57",
+ "approved": "사장님 ㅇㅋ 05:35",
+ "follows_done": 20,
+ "comments_done": 20,
+ "warnings": 0,
+ "note": "12~20번은 실행 중 크롬 응답 시간 초과 → 20곳 모두 게시물을 다시 열거나 게시 직후 화면으로 확인, 댓글 1개씩·중복 없음",
+ "items": [
+  {
+   "n": 1,
+   "account": "gudaeriiiii",
+   "post": "DhOtr-ejiZx",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 2,
+   "account": "nulloong.toon",
+   "post": "DhP8JdiErDY",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 3,
+   "account": "leeice_toon",
+   "post": "DhR0LBqqzWG",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 4,
+   "account": "job_kkoncy",
+   "post": "DhRg2SjSnEa",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 5,
+   "account": "ddduwap",
+   "post": "DhPQKzSkx7O",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 6,
+   "account": "isfp__toon",
+   "post": "DhO0IQmkh7h",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 7,
+   "account": "ildani.work",
+   "post": "DhPvU_kBMVk",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 8,
+   "account": "dont.dot.g.me",
+   "post": "DhNF5Z4H-Ca",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 9,
+   "account": "cone.sawon",
+   "post": "DhNNKEnpzOS",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 10,
+   "account": "cheerup_mindullae",
+   "post": "DhOfrQvTGgn",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 11,
+   "account": "gonan.kim",
+   "post": "DhSv36ohJc9",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 12,
+   "account": "chaegim_30",
+   "post": "DhRLy7rkv1-",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 13,
+   "account": "jjellyn.toon",
+   "post": "DhRZeFIkrcH",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 14,
+   "account": "marataste_toon",
+   "post": "DhQCa_2E5x4",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 15,
+   "account": "kkamg_gyul",
+   "post": "DhNVxoERHoo",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 16,
+   "account": "h0ney_news",
+   "post": "DhPy3GttH_q",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 17,
+   "account": "liveasy_zero",
+   "post": "DhNd6WtRRo_",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 18,
+   "account": "jipyung_day",
+   "post": "DhNCWzgyvIG",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 19,
+   "account": "2030moneyfilter",
+   "post": "DhSlYhUGPLi",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 20,
+   "account": "mulbong.office",
+   "post": "DhRoYeHPusr",
+   "followed": true,
+   "commented": true
+  }
+ ]
+}
