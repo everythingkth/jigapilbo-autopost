@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "band_rule": "비슷한 규모 = 경제·재테크·생활돈 계정 중 팔로워가 우리 단계의 비교 구간에 드는 곳. 우리 팔로워 100 미만: 1~5,000 / 100~1,000: 100~1만 / 1,000~1만: 1,000~5만 / 1만 이상: 우리의 0.3~3배. 우리 팔로워가 구간을 넘으면 다음 날 목록을 다시 짠다. 2주 넘게 릴스가 없거나 구간을 벗어난 계정은 새 계정으로 바꿔 항상 30개 유지.",
- "our_followers": 112,
+ "our_followers": 113,
  "accounts": [
   [
    "salary.recipe",
@@ -192,11 +192,19 @@
    ],
    [
     "smallogu",
-    16000
+    17000
    ],
    [
     "oneline.money",
     34000
+   ],
+   [
+    "sikraki.bap",
+    26000
+   ],
+   [
+    "40mister40",
+    10000
    ]
   ],
   "mega_100k_plus": [
@@ -230,11 +238,11 @@
    ],
    [
     "countryside.mouse",
-    130000
+    131000
    ],
    [
     "offthe_0931",
-    118000
+    123000
    ],
    [
     "ggulbees",
@@ -292,7 +300,16 @@
    "harusal_22": "최근 릴스 Dfo(11월 중순) 이후 없음(12/8 교체)",
    "g_zaing": "최근 릴스 DfU(11월 초) 이후 없음(12/8 교체)",
    "gooooseok": "릴스 2025 이후 없음(12/8 교체)",
-   "cheongjeul": "최근 릴스가 광고·수능·여행 위주로 방향 안 맞음(12/8 교체)"
+   "cheongjeul": "최근 릴스가 광고·수능·여행 위주로 방향 안 맞음(12/8 교체)",
+   "moru_diary_": "마지막 릴스 11/4(1224)",
+   "cream.economy": "마지막 릴스 2025-10-14(1224)",
+   "bunny_moneyes": "마지막 릴스 7/24(1224)",
+   "don._.mungchi": "마지막 릴스 11/25(1224)",
+   "karma.toon": "페이지 없음(1224)",
+   "sailog.kr": "연애 공감 계정, 방향 다름(1224)",
+   "2030moneyfilter": "릴스 없음(1224)",
+   "gag.ssul": "릴스 없음(1224)",
+   "ggu_tech": "투자자문 업체(1224)"
   },
   "note": "12/23: 우리 팔로워 112 → 비교 구간 100~1만으로 변경(100 미만은 under_100으로 옮김). 2주 넘게 릴스 없음·비공개·탭 비어 있음 계정 제외.",
   "backup": [],
@@ -336,6 +353,10 @@
    [
     "9to6.toon",
     37
+   ],
+   [
+    "job_kkoncy",
+    31
    ]
   ],
   "similar_100_10k": [
@@ -365,7 +386,7 @@
    ],
    [
     "good_mons",
-    1125
+    1123
    ],
    [
     "donmama_money",
@@ -377,7 +398,7 @@
    ],
    [
     "manwon_lab",
-    4106
+    4356
    ],
    [
     "ddoyaki.money",
@@ -457,27 +478,15 @@
    ],
    [
     "ollina_log",
-    174
-   ],
-   [
-    "cream.economy",
-    413
+    205
    ],
    [
     "domado.kun",
-    4605
+    4599
    ],
    [
     "ly_tax",
     1513
-   ],
-   [
-    "moru_diary_",
-    822
-   ],
-   [
-    "sailog.kr",
-    1860
    ],
    [
     "kang_teamjang11",
@@ -485,7 +494,7 @@
    ],
    [
     "quit.is.tomorrow",
-    110
+    138
    ],
    [
     "oopsfox.toon",
@@ -493,47 +502,27 @@
    ],
    [
     "chi.up_",
-    1076
+    1074
    ],
    [
     "sudal.worklog",
-    1079
-   ],
-   [
-    "karma.toon",
-    8251
-   ],
-   [
-    "don._.mungchi",
-    8926
+    1078
    ],
    [
     "asset_1page",
-    6593
-   ],
-   [
-    "bunny_moneyes",
-    5431
+    9665
    ],
    [
     "jules_pados",
     7815
    ],
    [
-    "40mister40",
-    9939
-   ],
-   [
-    "sikraki.bap",
-    9214
-   ],
-   [
     "ha_gwajang",
-    5032
+    5072
    ],
    [
     "chammat.toon",
-    6692
+    8304
    ],
    [
     "haru.jango",
@@ -541,7 +530,7 @@
    ],
    [
     "sogeum.toon",
-    7459
+    7693
    ],
    [
     "peanut.jamjam",
@@ -550,6 +539,34 @@
    [
     "econ.hanjang",
     232
+   ],
+   [
+    "gomdaeri.money",
+    134
+   ],
+   [
+    "eunjavu",
+    254
+   ],
+   [
+    "dadan_comic",
+    514
+   ],
+   [
+    "sunmoon.toon",
+    523
+   ],
+   [
+    "fire__journey",
+    600
+   ],
+   [
+    "itsyeon_money",
+    1185
+   ],
+   [
+    "ok_housing_note",
+    4263
    ]
   ]
  },
