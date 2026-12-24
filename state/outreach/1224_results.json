@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-24",
+ "ran": "2026-12-24 20:37~21:00",
+ "approved": "사장님 ㅇㅋ (20곳 모두)",
+ "follows_done": 20,
+ "comments_done": 20,
+ "warnings": 0,
+ "note": "7번은 입력 오타가 대조에서 걸려 지우고 다시 입력 후 게시. 8번에서 검사가 멈췄으나 남의 댓글 속 '명의도용차단' 글자였음(인스타 경고 아님). 프로필 팔로우 수 254→274로 확인",
+ "items": [
+  {
+   "n": 1,
+   "account": "haeyu_log",
+   "post": "DhOpMAOyuHC",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 2,
+   "account": "kkul_tune",
+   "post": "DhUPhKnSH9m",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 3,
+   "account": "eundun.2",
+   "post": "DhJC6r6AUUI",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 4,
+   "account": "last3hairs",
+   "post": "DhNGqQoz_t2",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 5,
+   "account": "sunmorning841",
+   "post": "DhHtm4LKgo0",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 6,
+   "account": "gguldon_",
+   "post": "DhNcs5-k9fw",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 7,
+   "account": "aekonomy.toon",
+   "post": "DhThU4LNceG",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 8,
+   "account": "meongdi",
+   "post": "DhNB5DWIIjK",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 9,
+   "account": "woo_rio.o",
+   "post": "DhHGeHkkTSL",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 10,
+   "account": "neromi_story",
+   "post": "DhUa6sTmLsc",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 11,
+   "account": "good_na.toon",
+   "post": "DhRjvgenq4H",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 12,
+   "account": "yeahd.toon",
+   "post": "DhUafAqGOjL",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 13,
+   "account": "basak.econ.cookie",
+   "post": "DhUQ4HsmBvS",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 14,
+   "account": "dubu.daeri",
+   "post": "DhUzufVIf_T",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 15,
+   "account": "wolgeup.memo",
+   "post": "DhVBDl6m-vx",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 16,
+   "account": "cozy.alba",
+   "post": "DhSkyHHu-Mc",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 17,
+   "account": "pakssi.toon",
+   "post": "DhT7PGdyVjf",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 18,
+   "account": "gomdi.toon",
+   "post": "DhURiOFEiUW",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 19,
+   "account": "napjak.potato",
+   "post": "DhT22e8jCvo",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 20,
+   "account": "mywaylife_toon",
+   "post": "DhUB1P1NTd4",
+   "followed": true,
+   "commented": true
+  }
+ ]
+}
