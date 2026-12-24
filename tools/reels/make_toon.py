@@ -65,7 +65,34 @@ def grid_html(spec):
 <div class="q">{q}</div>"""
 
 
+def rows_html(spec):
+    """12/24 공부 '내 칸 찾기': 월급별 줄 표. spec: layout=rows, topbar, status, lead="내 월급 줄 찾아보세요",
+    columns=["월급","하루",...], rows=[["220만","8만 4천",...]...], hi=강조할 열 번호(0부터), note="조건", question="..", expr=".." """
+    top = "<br>".join(rich(x) for x in spec["topbar"])
+    hi = spec.get("hi", 1)
+    cell = lambda t, k, c: f'<div class="{c}{" hi" if k == hi else ""}{" first" if k == 0 else ""}">{html.escape(t)}</div>'
+    head = "".join(cell(c, k, "th") for k, c in enumerate(spec["columns"]))
+    body = "".join('<div class="tr">' + "".join(cell(c, k, "td") for k, c in enumerate(r)) + "</div>" for r in spec["rows"])
+    br = lambda t: html.escape(t).replace(chr(10), "<br>")
+    base = grid_html({**spec, "options": [], "question": spec.get("question", "")})
+    css = f"""<style>
+.lead{{position:absolute;top:540px;left:60px;right:60px;font-weight:900;font-size:56px;letter-spacing:-1.5px;padding-left:12px}}
+.lead svg{{position:absolute;right:6px;top:-26px}}
+.tb{{position:absolute;top:640px;left:60px;right:60px;background:#fff;border:6px solid #4A2E1B;border-radius:34px;overflow:hidden}}
+.tr{{display:grid;grid-template-columns:1.05fr 1.15fr 1.2fr 1.2fr;height:104px;align-items:center;border-top:3px solid #E9DCC0}}
+.tr.h{{height:76px;background:#F5B82E;border-top:0}}
+.tr>div{{height:100%;display:flex;align-items:center;justify-content:center;letter-spacing:-1.5px}}
+.th{{font-weight:900;font-size:36px}}.td{{font-weight:800;font-size:42px;color:#8A6A45}}
+.td.first{{font-weight:900;font-size:46px;color:#4A2E1B}}.td.hi{{font-weight:900;font-size:46px;color:#E0611F;background:#FFF3D6}}
+.note{{position:absolute;top:1386px;left:60px;right:60px;text-align:center;font-weight:800;font-size:34px;line-height:1.36;letter-spacing:-0.8px}}
+</style>"""
+    return base + css + (f'<div class="lead">{br(spec.get("lead", ""))}{kkaeal.expr(spec.get("expr", "calc"), 130)}</div>'
+                         f'<div class="tb"><div class="tr h">{head}</div>{body}</div><div class="note">{br(spec.get("note", ""))}</div>')
+
+
 def panel_html(spec, i):
+    if spec.get("layout") == "rows":
+        return rows_html(spec)
     if spec.get("layout") == "grid":
         return grid_html(spec)
     p = spec["panels"][i]
