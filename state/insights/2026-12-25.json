@@ -1,13 +1,31 @@
 {
- "collected_at": "2026-12-25T04:13+09:00",
+ "collected_at": "2026-12-25T09:37+09:00",
  "account": {
   "username": "kkaeal.toon",
   "followers_count": 127,
   "follows_count": 274,
-  "media_count": 129,
+  "media_count": 130,
   "id": "30030839523173068"
  },
  "media": [
+  {
+   "id": "18108912284532399",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-24T23:34:35+0000",
+   "permalink": "https://www.instagram.com/reel/DhWZMmvx1W5/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "입사 1~3년차, 새해 1월부터 모으면 1,000만원 되는 달은 언제일까요? 번호만 댓글로 👇",
+   "reach": 124,
+   "saved": 0,
+   "shares": 0,
+   "views": 413,
+   "total_interactions": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 5200
+  },
   {
    "id": "18114747680352046",
    "media_type": "VIDEO",
@@ -15,16 +33,16 @@
    "timestamp": "2026-12-24T10:32:10+0000",
    "permalink": "https://www.instagram.com/reel/DhU_rRDpF8h/",
    "like_count": 7,
-   "comments_count": 7,
+   "comments_count": 11,
    "caption_head": "산타가 우리 회사에 선물을 딱 하나 놓고 간다면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 125,
+   "reach": 126,
    "saved": 0,
    "shares": 0,
-   "views": 162,
-   "total_interactions": 15,
+   "views": 163,
+   "total_interactions": 19,
    "likes": 7,
-   "comments": 7,
-   "ig_reels_avg_watch_time": 6747
+   "comments": 11,
+   "ig_reels_avg_watch_time": 8240
   },
   {
    "id": "18110286578361120",
@@ -35,7 +53,7 @@
    "like_count": 0,
    "comments_count": 0,
    "caption_head": "A. 10분 더 앉아 있다가 회사 돈으로 탄다 vs B. 23,000원 내고 지금 당장 간다. 여러분은? 👇",
-   "reach": 111,
+   "reach": 112,
    "saved": 0,
    "shares": 0,
    "views": 130,
@@ -215,14 +233,14 @@
    "like_count": 15,
    "comments_count": 2,
    "caption_head": "여러분은 1억 몇 위 코스예요? 1위~6위 숫자로 댓글 👇",
-   "reach": 15911,
+   "reach": 15941,
    "saved": 29,
    "shares": 19,
-   "views": 26830,
+   "views": 26890,
    "total_interactions": 67,
    "likes": 15,
    "comments": 2,
-   "ig_reels_avg_watch_time": 8832
+   "ig_reels_avg_watch_time": 8837
   },
   {
    "id": "18122809744792978",
@@ -236,11 +254,11 @@
    "reach": 1742,
    "saved": 0,
    "shares": 1,
-   "views": 2261,
+   "views": 2262,
    "total_interactions": 10,
    "likes": 7,
    "comments": 2,
-   "ig_reels_avg_watch_time": 7487
+   "ig_reels_avg_watch_time": 7484
   },
   {
    "id": "18186459694437752",
@@ -504,10 +522,10 @@
    "comments_count": 4,
    "caption_head": "12월 31일이 지나면 올해 공제에 못 넣는 것들, 한 장으로 정리했어요 📌 (기준일 2026년 12월 11일)",
    "reach": 23552,
-   "saved": 285,
+   "saved": 286,
    "shares": 46,
-   "views": 40281,
-   "total_interactions": 391,
+   "views": 40293,
+   "total_interactions": 392,
    "likes": 48,
    "comments": 4,
    "ig_reels_avg_watch_time": 9594
@@ -650,11 +668,11 @@
    "reach": 6334,
    "saved": 27,
    "shares": 1,
-   "views": 9122,
+   "views": 9123,
    "total_interactions": 41,
    "likes": 11,
    "comments": 0,
-   "ig_reels_avg_watch_time": 6184
+   "ig_reels_avg_watch_time": 6183
   },
   {
    "id": "17919099600588461",
@@ -889,24 +907,6 @@
    "likes": 3,
    "comments": 0,
    "ig_reels_avg_watch_time": 3297
-  },
-  {
-   "id": "18234182788330944",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-12-04T03:34:01+0000",
-   "permalink": "https://www.instagram.com/reel/Dggv6ptOVdw/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_head": "깨알이 새 안경 30만원… 이것도 연말정산에 들어갈까? 👓",
-   "reach": 114,
-   "saved": 1,
-   "shares": 0,
-   "views": 126,
-   "total_interactions": 2,
-   "likes": 1,
-   "comments": 0,
-   "ig_reels_avg_watch_time": 1713
   }
  ]
 }
