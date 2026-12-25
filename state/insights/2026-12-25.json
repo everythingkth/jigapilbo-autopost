@@ -1,30 +1,48 @@
 {
- "collected_at": "2026-12-25T09:37+09:00",
+ "collected_at": "2026-12-25T15:56+09:00",
  "account": {
   "username": "kkaeal.toon",
-  "followers_count": 127,
+  "followers_count": 129,
   "follows_count": 274,
-  "media_count": 130,
+  "media_count": 131,
   "id": "30030839523173068"
  },
  "media": [
+  {
+   "id": "18139767388678238",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-25T03:35:41+0000",
+   "permalink": "https://www.instagram.com/reel/DhW0zvPvCN2/",
+   "like_count": 1,
+   "comments_count": 0,
+   "caption_head": "내 월급 줄 찾아보세요 👇 연차 며칠 남았는지 숫자만 댓글로!",
+   "reach": 1147,
+   "saved": 1,
+   "shares": 0,
+   "views": 1728,
+   "total_interactions": 3,
+   "likes": 1,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 6479
+  },
   {
    "id": "18108912284532399",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-24T23:34:35+0000",
    "permalink": "https://www.instagram.com/reel/DhWZMmvx1W5/",
-   "like_count": 0,
-   "comments_count": 0,
+   "like_count": 3,
+   "comments_count": 2,
    "caption_head": "입사 1~3년차, 새해 1월부터 모으면 1,000만원 되는 달은 언제일까요? 번호만 댓글로 👇",
-   "reach": 124,
-   "saved": 0,
-   "shares": 0,
-   "views": 413,
-   "total_interactions": 0,
-   "likes": 0,
-   "comments": 0,
-   "ig_reels_avg_watch_time": 5200
+   "reach": 1090,
+   "saved": 4,
+   "shares": 2,
+   "views": 1951,
+   "total_interactions": 11,
+   "likes": 3,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 4822
   },
   {
    "id": "18114747680352046",
@@ -32,17 +50,17 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-24T10:32:10+0000",
    "permalink": "https://www.instagram.com/reel/DhU_rRDpF8h/",
-   "like_count": 7,
-   "comments_count": 11,
+   "like_count": 8,
+   "comments_count": 12,
    "caption_head": "산타가 우리 회사에 선물을 딱 하나 놓고 간다면 몇 번? 번호 하나만 댓글로 👇",
-   "reach": 126,
+   "reach": 127,
    "saved": 0,
    "shares": 0,
-   "views": 163,
-   "total_interactions": 19,
-   "likes": 7,
-   "comments": 11,
-   "ig_reels_avg_watch_time": 8240
+   "views": 170,
+   "total_interactions": 21,
+   "likes": 8,
+   "comments": 12,
+   "ig_reels_avg_watch_time": 8661
   },
   {
    "id": "18110286578361120",
@@ -71,14 +89,14 @@
    "like_count": 2,
    "comments_count": 0,
    "caption_head": "입사 1~3년차, 내년엔 월급의 몇 %를 저축할 거예요? 숫자만 댓글로 👇",
-   "reach": 1191,
+   "reach": 1193,
    "saved": 3,
    "shares": 0,
-   "views": 1932,
+   "views": 1940,
    "total_interactions": 5,
    "likes": 2,
    "comments": 0,
-   "ig_reels_avg_watch_time": 7522
+   "ig_reels_avg_watch_time": 7548
   },
   {
    "id": "18372825721218432",
@@ -114,7 +132,7 @@
    "total_interactions": 10,
    "likes": 2,
    "comments": 8,
-   "ig_reels_avg_watch_time": 5422
+   "ig_reels_avg_watch_time": 5436
   },
   {
    "id": "18109486178018007",
@@ -132,7 +150,7 @@
    "total_interactions": 11,
    "likes": 3,
    "comments": 8,
-   "ig_reels_avg_watch_time": 6872
+   "ig_reels_avg_watch_time": 6874
   },
   {
    "id": "17894727765620531",
@@ -150,7 +168,7 @@
    "total_interactions": 4,
    "likes": 2,
    "comments": 2,
-   "ig_reels_avg_watch_time": 5483
+   "ig_reels_avg_watch_time": 5487
   },
   {
    "id": "17920202481481296",
@@ -168,7 +186,7 @@
    "total_interactions": 5,
    "likes": 3,
    "comments": 2,
-   "ig_reels_avg_watch_time": 2356
+   "ig_reels_avg_watch_time": 2386
   },
   {
    "id": "17964329247011914",
@@ -179,14 +197,14 @@
    "like_count": 5,
    "comments_count": 2,
    "caption_head": "입사 1~3년차, 학자금 대출 갚는 중이라면 이것만 보면 돼요 👇",
-   "reach": 121,
+   "reach": 122,
    "saved": 0,
    "shares": 0,
-   "views": 161,
+   "views": 164,
    "total_interactions": 7,
    "likes": 5,
    "comments": 2,
-   "ig_reels_avg_watch_time": 3712
+   "ig_reels_avg_watch_time": 3782
   },
   {
    "id": "18125396317998050",
@@ -204,7 +222,7 @@
    "total_interactions": 6,
    "likes": 4,
    "comments": 2,
-   "ig_reels_avg_watch_time": 194544
+   "ig_reels_avg_watch_time": 193234
   },
   {
    "id": "17898841824438055",
@@ -233,14 +251,14 @@
    "like_count": 15,
    "comments_count": 2,
    "caption_head": "여러분은 1억 몇 위 코스예요? 1위~6위 숫자로 댓글 👇",
-   "reach": 15941,
+   "reach": 15958,
    "saved": 29,
    "shares": 19,
-   "views": 26890,
+   "views": 26910,
    "total_interactions": 67,
    "likes": 15,
    "comments": 2,
-   "ig_reels_avg_watch_time": 8837
+   "ig_reels_avg_watch_time": 8833
   },
   {
    "id": "18122809744792978",
@@ -254,11 +272,11 @@
    "reach": 1742,
    "saved": 0,
    "shares": 1,
-   "views": 2262,
+   "views": 2263,
    "total_interactions": 10,
    "likes": 7,
    "comments": 2,
-   "ig_reels_avg_watch_time": 7484
+   "ig_reels_avg_watch_time": 7482
   },
   {
    "id": "18186459694437752",
@@ -312,7 +330,7 @@
    "total_interactions": 8,
    "likes": 4,
    "comments": 4,
-   "ig_reels_avg_watch_time": 5806
+   "ig_reels_avg_watch_time": 5811
   },
   {
    "id": "17918764617287372",
@@ -344,11 +362,11 @@
    "reach": 4694,
    "saved": 55,
    "shares": 12,
-   "views": 7273,
+   "views": 7274,
    "total_interactions": 78,
    "likes": 10,
    "comments": 0,
-   "ig_reels_avg_watch_time": 7046
+   "ig_reels_avg_watch_time": 7045
   },
   {
    "id": "17964457428294506",
@@ -377,14 +395,14 @@
    "like_count": 2,
    "comments_count": 2,
    "caption_head": "월급이 통장을 스쳐 간 시간, 여러분은 몇 분이었어요? 댓글로 👇",
-   "reach": 118,
+   "reach": 119,
    "saved": 0,
    "shares": 0,
-   "views": 142,
+   "views": 143,
    "total_interactions": 4,
    "likes": 2,
    "comments": 2,
-   "ig_reels_avg_watch_time": 2364
+   "ig_reels_avg_watch_time": 2426
   },
   {
    "id": "18098969012186822",
@@ -402,7 +420,7 @@
    "total_interactions": 34,
    "likes": 6,
    "comments": 8,
-   "ig_reels_avg_watch_time": 13326
+   "ig_reels_avg_watch_time": 13325
   },
   {
    "id": "18378833194209670",
@@ -452,7 +470,7 @@
    "reach": 70658,
    "saved": 189,
    "shares": 145,
-   "views": 116393,
+   "views": 116395,
    "total_interactions": 466,
    "likes": 117,
    "comments": 0,
@@ -474,7 +492,7 @@
    "total_interactions": 8,
    "likes": 3,
    "comments": 2,
-   "ig_reels_avg_watch_time": 4240
+   "ig_reels_avg_watch_time": 4243
   },
   {
    "id": "18092281283330620",
@@ -485,7 +503,7 @@
    "like_count": 1,
    "comments_count": 0,
    "caption_head": "월급 250만원이면 통장엔 얼마 올까요? 💸 깨알이 돈 흐름 해부 4편이에요.",
-   "reach": 163,
+   "reach": 164,
    "saved": 1,
    "shares": 0,
    "views": 184,
@@ -518,17 +536,17 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-15T06:08:27+0000",
    "permalink": "https://www.instagram.com/reel/Dg9WWGOhL7M/",
-   "like_count": 48,
+   "like_count": 49,
    "comments_count": 4,
    "caption_head": "12월 31일이 지나면 올해 공제에 못 넣는 것들, 한 장으로 정리했어요 📌 (기준일 2026년 12월 11일)",
-   "reach": 23552,
-   "saved": 286,
+   "reach": 23556,
+   "saved": 288,
    "shares": 46,
-   "views": 40293,
-   "total_interactions": 392,
-   "likes": 48,
+   "views": 40318,
+   "total_interactions": 395,
+   "likes": 49,
    "comments": 4,
-   "ig_reels_avg_watch_time": 9594
+   "ig_reels_avg_watch_time": 9592
   },
   {
    "id": "18132631966880973",
@@ -600,7 +618,7 @@
    "total_interactions": 8,
    "likes": 3,
    "comments": 5,
-   "ig_reels_avg_watch_time": 4191
+   "ig_reels_avg_watch_time": 4203
   },
   {
    "id": "18111394454213657",
@@ -889,24 +907,6 @@
    "likes": 3,
    "comments": 0,
    "ig_reels_avg_watch_time": 2027
-  },
-  {
-   "id": "18023510669738758",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-12-04T10:35:10+0000",
-   "permalink": "https://www.instagram.com/reel/DghgGfRBcWj/",
-   "like_count": 3,
-   "comments_count": 0,
-   "caption_head": "입사 2년차 깨알이 통장에 연말 보너스 100만원이 들어온다면? 딱 한 곳에만 쓸 수 있어요.",
-   "reach": 161,
-   "saved": 0,
-   "shares": 0,
-   "views": 175,
-   "total_interactions": 3,
-   "likes": 3,
-   "comments": 0,
-   "ig_reels_avg_watch_time": 3297
   }
  ]
 }
