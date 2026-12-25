@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-25",
+ "ran": "2026-12-25 20:58~21:23",
+ "approved": "사장님 ㅇㅋ (20곳 모두)",
+ "follows_done": 20,
+ "comments_done": 20,
+ "warnings": 0,
+ "note": "1번은 팔로우 뒤 게시 단추 자리가 달라 댓글이 안 올라가서 2번 뒤에 다시 열어 게시(중복 없음). 프로필 팔로우 수 274→294로 확인. 간격 55~92초",
+ "items": [
+  {
+   "n": 1,
+   "account": "hans_work_dairy",
+   "post": "DhSPqONPVvz",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 2,
+   "account": "seoyoon_cider.sip",
+   "post": "DhR4DZ8o94P",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 3,
+   "account": "saldasalda.toon",
+   "post": "DhQt4O-mNu9",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 4,
+   "account": "ggamjeongdiary.official",
+   "post": "DhNBwvgH2wN",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 5,
+   "account": "nep.sawon",
+   "post": "DhSXQOqDUqI",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 6,
+   "account": "eggsinbong",
+   "post": "DhPAt2dmPSp",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 7,
+   "account": "don.ttaeng",
+   "post": "DhSpGutjldr",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 8,
+   "account": "nalji_toon",
+   "post": "DhPMohck2q8",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 9,
+   "account": "lifeisanegg94",
+   "post": "DhLMvb_xiXB",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 10,
+   "account": "che_che_13",
+   "post": "DhKT-W9o-0c",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 11,
+   "account": "gamja_daeri.toon",
+   "post": "DhAeShekwm5",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 12,
+   "account": "memo._.room",
+   "post": "DhSSo7wPaMd",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 13,
+   "account": "kimkwajang.toon",
+   "post": "DhPEy-LEvOL",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 14,
+   "account": "jang_gwajang_toon",
+   "post": "DhXdHMlvDyS",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 15,
+   "account": "chu_pikong",
+   "post": "DhXLTBviif-",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 16,
+   "account": "salesman.diary.kr",
+   "post": "DhUx2-eCSMr",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 17,
+   "account": "jamestoon_illi",
+   "post": "DhXfzQNBb9P",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 18,
+   "account": "villa_dongchang",
+   "post": "DhXkOGfBqUL",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 19,
+   "account": "hayu.money",
+   "post": "DhXQomxoxWx",
+   "followed": true,
+   "commented": true
+  },
+  {
+   "n": 20,
+   "account": "richbee_diary",
+   "post": "DhWLmQyBUID",
+   "followed": true,
+   "commented": true
+  }
+ ]
+}
