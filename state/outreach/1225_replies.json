@@ -170,6 +170,36 @@
    "status": "posted",
    "liked": true,
    "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "wolgeup.memo",
+   "where": "DhVBDl6m-vx/c/17923140543538703",
+   "comment": "@kkaeal.toon 맞아요, 그 14번의 수정을 지나고 나니 이런 말도 듣게 되더라고요 ㅋㅋ 따뜻한 댓글 감사해요! 연말 마무리도 화이팅이에요 🦦",
+   "text": "14번 고친 메일이 그 한마디로 돌아왔네요 ㅋㅋ 월급메모님도 연말 마무리 화이팅이에요! 🦦",
+   "sha16": "271d7b6a491a6007",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "cone.sawon",
+   "where": "DhNNKEnpzOS/c/18174513133469810",
+   "comment": "저도 5시 59분부터 다리 떨고 있어요ㅋㅋ 침대랑 이불 약속은 진짜 못 미뤄요!",
+   "text": "5시 59분 동지 만났네요 ㅋㅋ 주말까지는 이불이랑 약속 꽉 채우기로 해요!",
+   "sha16": "d51b41fb456662dd",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "eundun.2",
+   "where": "DhJC6r6AUUI/c/17880825954586063",
+   "comment": "@kkaeal.toon ㅋㅋㅋㅋㅋ 오늘은 저도 어제의 나를 배신하고 푹 쉬어 보려고요,,, 메리 크리스마스 🫠",
+   "text": "그런 배신은 대찬성이에요 ㅋㅋ 주말까지 이어서 푹 쉬어요. 메리 크리스마스! 🫠",
+   "sha16": "86ca22b607ce926f",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
   }
  ],
  "skipped": [
@@ -177,6 +207,24 @@
    "from": "gguldon_",
    "where": "DhNcs5-k9fw",
    "reason": "'메시지함 확인 부탁드려요'는 댓글마다 똑같이 달리는 자동 안내. DM도 열지 않음"
+  },
+  {
+   "from": "neromi_story",
+   "where": "DhUa6sTmLsc",
+   "comment": "@kkaeal.toon 기대해주세요😉",
+   "reason": "하루 20개가 차서 12/26 아침 점검으로 넘김(인사로 끝난 말)"
+  },
+  {
+   "from": "marataste_toon",
+   "where": "DhQCa_2E5x4",
+   "comment": "감사합니다ㅋㅋ 알림처럼 딱 맞춰 다음 이야기로 찾아올게요! 독자님도 푹 쉬는 하루 보내세요☺️",
+   "reason": "하루 20개가 차서 12/26 아침 점검으로 넘김(인사로 끝난 말)"
+  },
+  {
+   "from": "basak.econ.cookie",
+   "where": "DhUQ4HsmBvS",
+   "comment": "@kkaeal.toon 네, 새해에도 자주 뵈어요! 🍪 …",
+   "reason": "하루 20개가 차서 12/26 아침 점검으로 넘김(인사로 끝난 말)"
   }
  ]
 }
