@@ -1,6 +1,13 @@
 {
  "date": "2026-12-26",
- "skipped": [],
+ "skipped": [
+  {
+   "to": "richbee.zip",
+   "where": "DhWLmQyBUID/c/18507335650106683",
+   "comment": "@kkaeal.toon ❤️❤️❤️❤️",
+   "why": "하루 20개를 채워 12/27 아침으로 넘김"
+  }
+ ],
  "items": [
   {
    "to": "chu_pikong",
@@ -128,6 +135,76 @@
    "comment": "고맙습니다ㅋㅋ 독자님도 주말 푹 쉬세요☺️ 다음 이야기도 챙겨 봐 주신다니 힘나요!",
    "text": "힘나신다니 저도 기뻐요 ㅋㅋ 다음 이야기 올라오면 바로 보러 갈게요!",
    "sha16": "16d61893b57a17ab",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "amoreugetda",
+   "where": "DhXlA34BhNc/c/17992175547103346",
+   "comment": "저는 2번 '쌓인 메일 0통'에 한 표요… 7번은 '팀장님도 아직 연휴 중'",
+   "text": "7번 '팀장님도 아직 연휴 중' 이건 반칙이에요 ㅋㅋ 2번에 한 표 적어 둘게요. 팔로우도 고마워요 🦊",
+   "sha16": "6568ddf481845216",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "salesman.diary.kr",
+   "where": "DhUx2-eCSMr/c/18503728894128841",
+   "comment": "C파 반갑네요 ㅋㅋ 일단 눕고 봐야 하루가 끝나죠 😌…",
+   "text": "C파 모임은 누워서 하는 걸로요 ㅋㅋ 주말만큼은 전화 안 오길 바라요!",
+   "sha16": "bae86040e4e111c2",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "jamestoon_illi",
+   "where": "DhXfzQNBb9P/c/18118869053144072",
+   "comment": "@kkaeal.toon 맞아요, 25일 전이면 표준약관상 10% 구간인데… 2화에서 그 특약의 함정을 하나씩 짚어 드릴게요!",
+   "text": "확인 서명까지 봐야 하는군요, 하나 배웠어요. 2화도 챙겨 볼게요!",
+   "sha16": "ec35b9d4c1e2a50b",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "villa_dongchang",
+   "where": "DhXkOGfBqUL/c/18135990361770465",
+   "comment": "@kkaeal.toon ㅋㅋㅋ 동찬이의 운명은 곧 공개됩니다! 안 늦었을지 한번 맞혀보세요 👀",
+   "text": "저는 1분 차이로 세이프에 걸게요 ㅋㅋ 동찬이 힘내요 👀",
+   "sha16": "64b531df486cf261",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "don.ttaeng",
+   "where": "DhSpGutjldr/c/18010805226037084",
+   "comment": "@kkaeal.toon 만원의행복 도전!!😂",
+   "text": "도전 받았어요 ㅋㅋ 다음 월급날에 만원 살아남았는지 서로 확인해요!",
+   "sha16": "baa87080e6a4ddc8",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "basak.econ.cookie",
+   "where": "DhUQ4HsmBvS/c/17923816740532766",
+   "comment": "@kkaeal.toon 네, 새해에도 바삭한 경제 소식으로 찾아올게요!…",
+   "text": "새해 복 많이 받으세요 🍪 바삭한 소식 기다릴게요!",
+   "sha16": "3ea5e4e50a87bb26",
+   "status": "posted",
+   "liked": true,
+   "placement": "댓글 밑 답글(새로 불러와 확인)"
+  },
+  {
+   "to": "marataste_toon",
+   "where": "DhQCa_2E5x4/c/17975205765230875",
+   "comment": "저도 덕분에 기분 좋게 주말 보내고 있어요ㅋㅋ…",
+   "text": "든든한 독자 한 명 여기 있어요 ㅋㅋ 남은 주말도 맛있게 보내요!",
+   "sha16": "99fe9822698c78c0",
    "status": "posted",
    "liked": true,
    "placement": "댓글 밑 답글(새로 불러와 확인)"
