@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "band_rule": "비슷한 규모 = 경제·재테크·생활돈 계정 중 팔로워가 우리 단계의 비교 구간에 드는 곳. 우리 팔로워 100 미만: 1~5,000 / 100~1,000: 100~1만 / 1,000~1만: 1,000~5만 / 1만 이상: 우리의 0.3~3배. 우리 팔로워가 구간을 넘으면 다음 날 목록을 다시 짠다. 2주 넘게 릴스가 없거나 구간을 벗어난 계정은 새 계정으로 바꿔 항상 30개 유지.",
- "our_followers": 127,
+ "our_followers": 134,
  "accounts": [
   [
    "salary.recipe",
@@ -151,10 +151,6 @@
     50000
    ],
    [
-    "finguide.money",
-    48000
-   ],
-   [
     "egen.husband",
     48000
    ],
@@ -205,6 +201,18 @@
    [
     "40mister40",
     10000
+   ],
+   [
+    "we_receipt_",
+    98000
+   ],
+   [
+    "ssap__p",
+    84000
+   ],
+   [
+    "moa._youn",
+    56000
    ]
   ],
   "mega_100k_plus": [
@@ -258,7 +266,7 @@
    ],
    [
     "next_step_yong",
-    110000
+    111000
    ],
    [
     "jiin_unni",
@@ -315,7 +323,9 @@
    "dotori_economics": "최근 릴스 12/9(1225)",
    "algamja.money": "94명, 테마주 위주(1225)",
    "suwon.fixnote": "릴스 없음(1225)",
-   "working_nyang": "릴스 없음(1225)"
+   "working_nyang": "릴스 없음(1225)",
+   "finguide.money": "마지막 릴스 12/8(1226)",
+   "dabu_toon": "마지막 릴스 12/5(1226)"
   },
   "note": "12/23: 우리 팔로워 112 → 비교 구간 100~1만으로 변경(100 미만은 under_100으로 옮김). 2주 넘게 릴스 없음·비공개·탭 비어 있음 계정 제외.",
   "backup": [],
@@ -363,6 +373,10 @@
    [
     "job_kkoncy",
     31
+   ],
+   [
+    "ttodo_log",
+    20
    ]
   ],
   "similar_100_10k": [
@@ -408,11 +422,11 @@
    ],
    [
     "shwan_tip",
-    2440
+    2461
    ],
    [
     "doit_jaemu",
-    471
+    476
    ],
    [
     "gonggamintoon",
@@ -432,7 +446,7 @@
    ],
    [
     "hanmadi.toon",
-    1157
+    1450
    ],
    [
     "money.lap.log",
@@ -444,7 +458,7 @@
    ],
    [
     "dink_money_toon",
-    528
+    551
    ],
    [
     "n_jabi_",
@@ -452,23 +466,19 @@
    ],
    [
     "so_what_toon",
-    1886
+    2354
    ],
    [
     "why.jeoreolkka",
-    687
+    693
    ],
    [
     "gaedaeri_ant",
-    2190
+    2215
    ],
    [
     "kangmuji_toon",
     758
-   ],
-   [
-    "dabu_toon",
-    855
    ],
    [
     "ollina_log",
@@ -484,7 +494,7 @@
    ],
    [
     "kang_teamjang11",
-    1052
+    1084
    ],
    [
     "quit.is.tomorrow",
@@ -492,7 +502,7 @@
    ],
    [
     "oopsfox.toon",
-    986
+    1023
    ],
    [
     "chi.up_",
@@ -528,7 +538,7 @@
    ],
    [
     "peanut.jamjam",
-    9844
+    9941
    ],
    [
     "econ.hanjang",
