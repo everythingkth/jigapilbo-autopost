@@ -943,16 +943,16 @@
  "2026-12-26_S014": {
   "_errors": {
    "instagram_reel": {
-    "at": "2026-12-26T16:00:43+09:00",
-    "error": "IG 최근 게시물 실패 HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"type\": \"OAuthException\", \"code\": 190, \"error_subcode\": 0, \"fbtrace_id\": \"APawR0v5yOaG84iwIOh21W8\"}}"
+    "at": "2026-12-26T16:20:45+09:00",
+    "error": "IG 최근 게시물 실패 HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"type\": \"OAuthException\", \"code\": 190, \"error_subcode\": 0, \"fbtrace_id\": \"ApklvhZEIbrA0tuHxx_9mEr\"}}"
    }
   }
  },
  "2026-12-26_S015": {
   "_errors": {
    "instagram_reel": {
-    "at": "2026-12-26T16:00:43+09:00",
-    "error": "IG 최근 게시물 실패 HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"type\": \"OAuthException\", \"code\": 190, \"error_subcode\": 0, \"fbtrace_id\": \"AlSU40GXdesfKap3dgykor6\"}}"
+    "at": "2026-12-26T16:20:45+09:00",
+    "error": "IG 최근 게시물 실패 HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"type\": \"OAuthException\", \"code\": 190, \"error_subcode\": 0, \"fbtrace_id\": \"A0aP6YLFBliMq9xGthRWzmh\"}}"
    }
   }
  }
