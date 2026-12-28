@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "band_rule": "비슷한 규모 = 경제·재테크·생활돈 계정 중 팔로워가 우리 단계의 비교 구간에 드는 곳. 우리 팔로워 100 미만: 1~5,000 / 100~1,000: 100~1만 / 1,000~1만: 1,000~5만 / 1만 이상: 우리의 0.3~3배. 우리 팔로워가 구간을 넘으면 다음 날 목록을 다시 짠다. 2주 넘게 릴스가 없거나 구간을 벗어난 계정은 새 계정으로 바꿔 항상 30개 유지.",
- "our_followers": 134,
+ "our_followers": 143,
  "accounts": [
   [
    "salary.recipe",
@@ -184,7 +184,7 @@
    ],
    [
     "money_life_bal",
-    27000
+    26000
    ],
    [
     "smallogu",
@@ -196,7 +196,7 @@
    ],
    [
     "sikraki.bap",
-    26000
+    29000
    ],
    [
     "40mister40",
@@ -325,7 +325,11 @@
    "suwon.fixnote": "릴스 없음(1225)",
    "working_nyang": "릴스 없음(1225)",
    "finguide.money": "마지막 릴스 12/8(1226)",
-   "dabu_toon": "마지막 릴스 12/5(1226)"
+   "dabu_toon": "마지막 릴스 12/5(1226)",
+   "today_somopoom": "마지막 릴스 12/6(1228)",
+   "mani.moayo": "릴스 없음(1228)",
+   "moa.nyang2": "릴스 없음, 카드뉴스만(1228)",
+   "salesman.diary.kr": "릴스 없음, 1명(1228)"
   },
   "note": "12/23: 우리 팔로워 112 → 비교 구간 100~1만으로 변경(100 미만은 under_100으로 옮김). 2주 넘게 릴스 없음·비공개·탭 비어 있음 계정 제외.",
   "backup": [],
@@ -377,6 +381,22 @@
    [
     "ttodo_log",
     20
+   ],
+   [
+    "jang_gwajang_toon",
+    49
+   ],
+   [
+    "richbee_k",
+    32
+   ],
+   [
+    "villa_dongchang",
+    29
+   ],
+   [
+    "k_sesooni",
+    17
    ]
   ],
   "similar_100_10k": [
@@ -410,15 +430,15 @@
    ],
    [
     "manwon_lab",
-    4356
+    4697
    ],
    [
     "ddoyaki.money",
-    1713
+    1746
    ],
    [
     "machanceo",
-    1745
+    2211
    ],
    [
     "shwan_tip",
@@ -434,15 +454,11 @@
    ],
    [
     "ssuggi._",
-    3235
+    3239
    ],
    [
     "kimbujang_leedaeli",
-    1602
-   ],
-   [
-    "today_somopoom",
-    352
+    1834
    ],
    [
     "hanmadi.toon",
@@ -462,7 +478,7 @@
    ],
    [
     "n_jabi_",
-    407
+    412
    ],
    [
     "so_what_toon",
@@ -478,7 +494,7 @@
    ],
    [
     "kangmuji_toon",
-    758
+    776
    ],
    [
     "ollina_log",
@@ -506,7 +522,7 @@
    ],
    [
     "chi.up_",
-    1074
+    1073
    ],
    [
     "sudal.worklog",
@@ -522,7 +538,7 @@
    ],
    [
     "ha_gwajang",
-    5072
+    5074
    ],
    [
     "chammat.toon",
@@ -534,7 +550,7 @@
    ],
    [
     "sogeum.toon",
-    7693
+    8550
    ],
    [
     "peanut.jamjam",
@@ -542,7 +558,7 @@
    ],
    [
     "econ.hanjang",
-    232
+    277
    ],
    [
     "gomdaeri.money",
@@ -571,6 +587,18 @@
    [
     "ok_housing_note",
     4263
+   ],
+   [
+    "dubu.daeri",
+    262
+   ],
+   [
+    "basak.econ.cookie",
+    180
+   ],
+   [
+    "jamestoon_illi",
+    229
    ]
   ]
  },
